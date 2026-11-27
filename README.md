@@ -14,7 +14,7 @@ A reproducible public-data OSINT and statistical analysis comparing X (Twitter) 
 | **Earliest-Follower Social Graph** | **13 of 31 followers (41.9%)** have verified public X interactions or direct follows with `@santisiri`—including `@santisiri` directly following `@vlopezcom` (Pocoyó/Plim Plim MD, Spain), `@liendovictoria`, and `@emivelazquez6`, plus his brother **`@porliniers`** (Liniers, 641k followers, 46+/42+ posts), **`@poliamida`** (50+/49+), **`@elenriquecampos`** (16/45+), and 2021 `$UBI` beta tester **`@jorgeclaypole`** (51 followers, 9+/16+). | **Strongest signal**—consistent with X's phone-number/contact-book sync (*"Your contact joined X"*) at creation. |
 | **Deleted Oct 28 Reply** | On Oct 28, 2026, `@santisiri` RT'd `@DiPace4` (`15:51:53 ART`) and replied (`15:52:04 ART`). **47.9 seconds later** (`15:52:51 ART`, decoded from Snowflake ID `2115517168108634439`), `@PelucaVirga` replied in that exact thread and later deleted it (`@PelucaVirga` follows neither `@DiPace4` nor `@santisiri`). | Strong temporal + contextual coincidence. |
 | **Synchronized Topic Defenses** | Oct 17: Both defend Hernán Casciari (*"entregó TODAS las películas"* vs *"si existen las películas"*) **3 min 49 sec apart**. Oct 22: Both defend `@mgonto` / `@mbeaudroit` (Belo) against `@maxifirtman` **21 min apart**. Nov 14 & 26: `@PelucaVirga` calls `@fede_intern` *"Carrone el psicopata"* (unaccented, Siri's exact Nov 2025 epithet) and attacks Fede under his *"nada santi siri style"* tweet. | High thematic overlap across virtually all 21 tweets. |
-| **Timestamp Proximity (Monte Carlo)** | On the **21 surviving tweets only** (unbiased, excluding the thread-discovered deleted reply): **7/21** within 4 min vs **3.20** expected (`p = 0.0295`), and threshold-free median nearest gap **12.63 min** vs **25.54 min** expected (`p = 0.0607`). **Zero** sub-30s simultaneous collisions. | Modestly elevated clustering at `n=21`; no simultaneous-posting alibi. |
+| **Timestamp Proximity (Monte Carlo)** | On the **21 surviving tweets only** (unbiased): **0/21** within 1 min (account-switching floor), **7/21** within 4 min vs **3.20** expected (`p = 0.0295`), **9/21** within 8 min (`p = 0.0577`), **12/21** within 15 min (`p = 0.0539`), and threshold-free median gap **12.63 min** vs **25.41 min** (`p = 0.0627`). | Consistently elevated across all 4–15 min windows; zero simultaneous collisions. |
 | **Posting Hours (ART, UTC-3)** | Identical dead sleep window (`01:00–05:59 ART`: **0.0%** vs **0.7%**) and nearly identical morning/midday/afternoon/evening shares (within ~2–3% per block). | Compatible with same operator *or* same Buenos Aires timezone. |
 
 ---
@@ -97,10 +97,13 @@ Sampling random timestamps on the exact same ART calendar dates from `@santisiri
 
 | Dataset | Metric / Window | Expected by Chance | Observed | p-value |
 | :--- | :---: | :---: | :---: | :---: |
-| **21 surviving tweets only** *(unbiased primary test)* | **Median nearest gap** *(threshold-free)* | `25.54 min` | **`12.63 min`** | `0.0607` |
-| **21 surviving tweets only** *(unbiased primary test)* | `≤ 4 min` | `3.20` | **`7`** | **`0.0295`** |
-| **21 surviving tweets only** | `≤ 5 min` | `3.82` | `7` | `0.0682` |
+| **21 surviving tweets only** *(unbiased primary)* | **Median nearest gap** *(threshold-free)* | `25.41 min` | **`12.63 min`** | `0.0627` |
+| **21 surviving tweets only** *(unbiased primary)* | `≤ 1 min` *(simultaneous floor)* | `0.98` | `0` | `1.0000` |
 | **21 surviving tweets only** | `≤ 2 min` | `1.83` | `3` | `0.2728` |
+| **21 surviving tweets only** | `≤ 4 min` | `3.20` | **`7`** | **`0.0295`** |
+| **21 surviving tweets only** | `≤ 5 min` | `3.82` | `7` | `0.0682` |
+| **21 surviving tweets only** | `≤ 8 min` | `5.39` | **`9`** | `0.0577` |
+| **21 surviving tweets only** | `≤ 15 min` | `8.02` | **`12`** | `0.0539` |
 | *Sensitivity check: all 22 (incl. Oct 28 deleted)* | `≤ 4 min` | `3.25` | `8` | `0.0080`* |
 
 *\*Selection-bias note:* The Oct 28 deleted reply (`2115517168108634439`) was discovered by searching replies inside `@santisiri`'s thread, so including it in the permutation count biases the p-value downward. The **21 surviving tweets** rows (especially the threshold-free median test, `p = 0.0607`, and `≤ 4 min`, `p = 0.0295`) are the unbiased figures.

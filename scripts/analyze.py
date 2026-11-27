@@ -8,6 +8,7 @@ Run from repository root:
     python3 scripts/analyze.py
 """
 
+import bisect
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 import json
@@ -40,7 +41,13 @@ def load_json(name: str):
 
 
 def nearest_gap_seconds(ts: float, sorted_ss_ts: list[float]) -> float:
-    return min(abs(s - ts) for s in sorted_ss_ts)
+    i = bisect.bisect_left(sorted_ss_ts, ts)
+    best = 1e12
+    if i < len(sorted_ss_ts):
+        best = min(best, abs(sorted_ss_ts[i] - ts))
+    if i > 0:
+        best = min(best, abs(sorted_ss_ts[i - 1] - ts))
+    return best
 
 
 def main() -> None:
@@ -170,51 +177,47 @@ def main() -> None:
         for t in ss_all
     ]
 
+    windows = [1, 2, 4, 5, 8, 15]
     for label, dts in [
         ("21 surviving tweets only (unbiased primary)", [x[0] for x in pv_entries if x[1] != str(DELETED_OCT28_PV_ID)]),
         ("All 22 timestamps (sensitivity check; incl. Oct 28 deleted)", [x[0] for x in pv_entries]),
     ]:
         obs_gaps = [nearest_gap_seconds(dt.timestamp(), ss_ts) for dt in dts]
-        obs_w2 = sum(1 for g in obs_gaps if g <= 120)
-        obs_w4 = sum(1 for g in obs_gaps if g <= 240)
-        obs_w5 = sum(1 for g in obs_gaps if g <= 300)
+        obs_w = {w: sum(1 for g in obs_gaps if g <= w * 60) for w in windows}
         med = sorted(obs_gaps)[len(obs_gaps) // 2]
 
         rng = random.Random(42)
         n_trials = 10_000
         dates = [dt.astimezone(ART).date() for dt in dts]
-        c2 = c4 = c5 = c_med = 0
-        e2 = e4 = e5 = e_med = 0.0
+        c_w = {w: 0 for w in windows}
+        e_w = {w: 0.0 for w in windows}
+        c_med = 0
+        e_med = 0.0
         for _ in range(n_trials):
-            gs = []
-            for d in dates:
-                h = rng.choice(ss_empirical_hours)
-                dt_sim = datetime(d.year, d.month, d.day, h, 0, 0, tzinfo=ART) + timedelta(
-                    seconds=rng.random() * 3600.0
+            gs = [
+                nearest_gap_seconds(
+                    (
+                        datetime(d.year, d.month, d.day, rng.choice(ss_empirical_hours), 0, 0, tzinfo=ART)
+                        + timedelta(seconds=rng.random() * 3600.0)
+                    ).timestamp(),
+                    ss_ts,
                 )
-                gs.append(nearest_gap_seconds(dt_sim.timestamp(), ss_ts))
-            k2 = sum(1 for g in gs if g <= 120)
-            k4 = sum(1 for g in gs if g <= 240)
-            k5 = sum(1 for g in gs if g <= 300)
+                for d in dates
+            ]
+            for w in windows:
+                k = sum(1 for g in gs if g <= w * 60)
+                e_w[w] += k
+                if k >= obs_w[w]:
+                    c_w[w] += 1
             m_sim = sorted(gs)[len(gs) // 2]
-            e2 += k2
-            e4 += k4
-            e5 += k5
             e_med += m_sim
-            if k2 >= obs_w2:
-                c2 += 1
-            if k4 >= obs_w4:
-                c4 += 1
-            if k5 >= obs_w5:
-                c5 += 1
             if m_sim <= med:
                 c_med += 1
 
         print(f"\n[{label}] median={med/60:.2f}m, min={min(obs_gaps):.1f}s")
         print(f"  median gap (threshold-free): expected={e_med/n_trials/60:.2f}m, observed={med/60:.2f}m, p={c_med/n_trials:.4f}")
-        print(f"  <=2 min: expected={e2/n_trials:.2f}, observed={obs_w2}, p={c2/n_trials:.4f}")
-        print(f"  <=4 min: expected={e4/n_trials:.2f}, observed={obs_w4}, p={c4/n_trials:.4f}")
-        print(f"  <=5 min: expected={e5/n_trials:.2f}, observed={obs_w5}, p={c5/n_trials:.4f}")
+        for w in windows:
+            print(f"  <={w:2d} min: expected={e_w[w]/n_trials:5.2f}, observed={obs_w[w]:2d}, p={c_w[w]/n_trials:.4f}")
 
     print("\n" + "=" * 72)
     print("6. @PelucaVirga FOLLOW GRAPH")
