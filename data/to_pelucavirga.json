@@ -1,0 +1,1345 @@
+{
+  "data": [
+    {
+      "author_id": "841137455566839808",
+      "conversation_id": "2126008925120000120",
+      "created_at": "2026-11-26T22:30:00.000Z",
+      "edit_history_tweet_ids": [
+        "2126081061604282566"
+      ],
+      "id": "2126081061604282566",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 46,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126041346494366061",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@fede_intern @PelucaVirga Si no fuera por tu viejo petrolero que te banca todas tus estupideces serias un coder web de cuarta, larpeas ser Elon Musk con la guita de tus papis."
+    },
+    {
+      "author_id": "1232386252449734662",
+      "conversation_id": "2126008925120000120",
+      "created_at": "2026-11-26T21:15:05.000Z",
+      "edit_history_tweet_ids": [
+        "2126062210447491335"
+      ],
+      "id": "2126062210447491335",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 80,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126034034518290747",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @fede_intern No estaría nada mal poder competir con Siri.  Cuanto cotiza hoy ubi? Hay que darle la oportunidad a nuevas caras, el tipo forma en la Uba, se le tiene que tener respeto y además tiene su negocio, alimenta a varias familias."
+    },
+    {
+      "author_id": "1634677972979310594",
+      "conversation_id": "2126008925120000120",
+      "created_at": "2026-11-26T20:09:02.000Z",
+      "edit_history_tweet_ids": [
+        "2126045587724210413"
+      ],
+      "id": "2126045587724210413",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 454,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126043935277498399",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga te estoy diciendo que tenes razón, soy un hijo de puta. gracias mierdahumana por tu aporte anonimo, gran nickname\n\npor lo visto bastante gente cae en el larpeo y consume mis productos y servicios. los tengo hipnotizados."
+    },
+    {
+      "author_id": "1634677972979310594",
+      "conversation_id": "2126008925120000120",
+      "created_at": "2026-11-26T19:52:11.000Z",
+      "edit_history_tweet_ids": [
+        "2126041346494366061"
+      ],
+      "id": "2126041346494366061",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 935,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126034034518290747",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga amo ser un hijo de puta que cree que todo se compra. 100% me muero de ganas de ser como santi siri.\n\nseguí así anon, vas bien, me re sacaste la ficha"
+    },
+    {
+      "author_id": "1888751042",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T18:19:43.000Z",
+      "edit_history_tweet_ids": [
+        "2124930912106279025"
+      ],
+      "id": "2124930912106279025",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 25,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124871196957082056",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LeandroGonh @PelucaVirga @tendenciaytuits Otra puta que se puso como loquita"
+    },
+    {
+      "author_id": "248787997",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T17:56:53.000Z",
+      "edit_history_tweet_ids": [
+        "2124925168237568333"
+      ],
+      "id": "2124925168237568333",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 357,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124863362807091211",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @tendenciaytuits A penas me lo mostró mí señora le dije eso, putos malos."
+    },
+    {
+      "author_id": "1437724084478095368",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T17:50:06.000Z",
+      "edit_history_tweet_ids": [
+        "2124923459503276128"
+      ],
+      "id": "2124923459503276128",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 32,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124871196957082056",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LeandroGonh @PelucaVirga @tendenciaytuits Mariquita mala"
+    },
+    {
+      "author_id": "1863271735576956929",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T17:37:35.000Z",
+      "edit_history_tweet_ids": [
+        "2124920307513426131"
+      ],
+      "id": "2124920307513426131",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 122,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124863362807091211",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @tendenciaytuits Literal"
+    },
+    {
+      "author_id": "1495818848225878024",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T16:57:10.000Z",
+      "edit_history_tweet_ids": [
+        "2124910138809319817"
+      ],
+      "id": "2124910138809319817",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 57,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124871196957082056",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LeandroGonh @PelucaVirga @tendenciaytuits jaja lpm otro mas"
+    },
+    {
+      "author_id": "1076539122347634705",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T16:41:23.000Z",
+      "edit_history_tweet_ids": [
+        "2124906164156551646"
+      ],
+      "id": "2124906164156551646",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 525,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124863362807091211",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @tendenciaytuits Del amor al odio hay un paso, el año que viene se casan 😹😹😹"
+    },
+    {
+      "author_id": "1265523109286809603",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T16:31:24.000Z",
+      "edit_history_tweet_ids": [
+        "2124903652724736277"
+      ],
+      "id": "2124903652724736277",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 13,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124871196957082056",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LeandroGonh @PelucaVirga @tendenciaytuits Ahora son 3 putos malos"
+    },
+    {
+      "author_id": "1416895824873857030",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T16:07:00.000Z",
+      "edit_history_tweet_ids": [
+        "2124897512272298202"
+      ],
+      "id": "2124897512272298202",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 105,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124871196957082056",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LeandroGonh @PelucaVirga @tendenciaytuits Ay no te pongas puta mala como Robertito"
+    },
+    {
+      "author_id": "1816984084339462144",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T15:45:09.000Z",
+      "edit_history_tweet_ids": [
+        "2124892013543723438"
+      ],
+      "id": "2124892013543723438",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 119,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124871196957082056",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LeandroGonh @PelucaVirga @tendenciaytuits Literal otro puto malo jaja"
+    },
+    {
+      "author_id": "1887562705",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T15:39:47.000Z",
+      "edit_history_tweet_ids": [
+        "2124890662558650820"
+      ],
+      "id": "2124890662558650820",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 540,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124863362807091211",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @tendenciaytuits Nunca vi un nombre tan bien puesto como el tuyo."
+    },
+    {
+      "author_id": "1599949003155701761",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T15:32:38.000Z",
+      "edit_history_tweet_ids": [
+        "2124888865362018737"
+      ],
+      "id": "2124888865362018737",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 117,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124871196957082056",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LeandroGonh @PelucaVirga @tendenciaytuits Llorá más kukita"
+    },
+    {
+      "author_id": "1492211221772259329",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T14:50:43.000Z",
+      "edit_history_tweet_ids": [
+        "2124878315253080336"
+      ],
+      "id": "2124878315253080336",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 186,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124877470264619228",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@misscherryex @PelucaVirga @tendenciaytuits convengamos que pibe está laburando pero se le nota que no tenía la mejor onda y menos con robertito. él no veía un periodista veía una marica que puede ser un futuro rival jaja"
+    },
+    {
+      "author_id": "254291792",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T14:48:16.000Z",
+      "edit_history_tweet_ids": [
+        "2124877701433409881"
+      ],
+      "id": "2124877701433409881",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1124,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124863362807091211",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @tendenciaytuits Forro era el laburo del pibe"
+    },
+    {
+      "author_id": "1853370983819681792",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T14:47:21.000Z",
+      "edit_history_tweet_ids": [
+        "2124877470264619228"
+      ],
+      "id": "2124877470264619228",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 187,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124872270502113630",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@FedeHippie @PelucaVirga @tendenciaytuits Siii desde que vi el video lo pensé pero veía a todos defendiendo al pibe JAJAJAJ y no sabía cómo explicarlo"
+    },
+    {
+      "author_id": "844292809",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T14:41:37.000Z",
+      "edit_history_tweet_ids": [
+        "2124876027490881935"
+      ],
+      "id": "2124876027490881935",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 102,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124863362807091211",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @tendenciaytuits Como dice chili parker"
+    },
+    {
+      "author_id": "1492211221772259329",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T14:26:42.000Z",
+      "edit_history_tweet_ids": [
+        "2124872270502113630"
+      ],
+      "id": "2124872270502113630",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2068,
+        "like_count": 41,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124863362807091211",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @tendenciaytuits claramente peleas de locas malas. robertito le leyó la energía de loca mala y lo barrió jaja"
+    },
+    {
+      "author_id": "1636438747683143686",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T14:26:11.000Z",
+      "edit_history_tweet_ids": [
+        "2124872142236025015"
+      ],
+      "id": "2124872142236025015",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 217,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124871196957082056",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LeandroGonh @PelucaVirga @tendenciaytuits Otro puto malo"
+    },
+    {
+      "author_id": "1176291949709549570",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T14:22:26.000Z",
+      "edit_history_tweet_ids": [
+        "2124871196957082056"
+      ],
+      "id": "2124871196957082056",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2149,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124863362807091211",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @tendenciaytuits Pelotudo libertario tenías que ser. No tiene solución ustedes, se entienden porque tampoco laburaron en su vida."
+    },
+    {
+      "author_id": "1445138220912631813",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T14:19:57.000Z",
+      "edit_history_tweet_ids": [
+        "2124870573830332551"
+      ],
+      "id": "2124870573830332551",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1193,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124863362807091211",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @tendenciaytuits Seeeee jajajjajajajajajja eso mismo,todos putos ácidos jajajajajjajaa"
+    },
+    {
+      "author_id": "194359706",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T14:17:18.000Z",
+      "edit_history_tweet_ids": [
+        "2124869904650354845"
+      ],
+      "id": "2124869904650354845",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1794,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124863362807091211",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @tendenciaytuits Siempre fue así, el tema es que Robertito usa el poder de tener la cámara para agredir a un pibe que básicamente no le hizo nada."
+    },
+    {
+      "author_id": "701536252",
+      "conversation_id": "2123463927258550452",
+      "created_at": "2026-11-19T18:50:45.000Z",
+      "edit_history_tweet_ids": [
+        "2123489171100594332"
+      ],
+      "id": "2123489171100594332",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123466655585997264",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga porque insultas, retrasado mental?"
+    },
+    {
+      "author_id": "1882724783999115264",
+      "conversation_id": "2122732861337817139",
+      "created_at": "2026-11-18T02:44:34.000Z",
+      "edit_history_tweet_ids": [
+        "2122883634461818960"
+      ],
+      "id": "2122883634461818960",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 35,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2122793574194409784",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @NoEsPersonalBro lloralo boomer kukita!"
+    },
+    {
+      "author_id": "2904745397",
+      "conversation_id": "2122732861337817139",
+      "created_at": "2026-11-17T21:17:49.000Z",
+      "edit_history_tweet_ids": [
+        "2122801404775694677"
+      ],
+      "id": "2122801404775694677",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 77,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2122793574194409784",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @NoEsPersonalBro factos"
+    },
+    {
+      "author_id": "1129077212634898432",
+      "conversation_id": "2117322662347493514",
+      "created_at": "2026-11-03T13:42:10.000Z",
+      "edit_history_tweet_ids": [
+        "2117613306093674880"
+      ],
+      "id": "2117613306093674880",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 16,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2117545689328783467",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @Miss_Peruu y?!"
+    },
+    {
+      "author_id": "4292292021",
+      "conversation_id": "2117322662347493514",
+      "created_at": "2026-11-03T12:29:57.000Z",
+      "edit_history_tweet_ids": [
+        "2117595135114445267"
+      ],
+      "id": "2117595135114445267",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 16,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2117545689328783467",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @Miss_Peruu Y eso que tiene que ver con Maratea?"
+    },
+    {
+      "author_id": "1305543328738443264",
+      "conversation_id": "2115507179654455543",
+      "created_at": "2026-10-28T19:51:48.000Z",
+      "edit_history_tweet_ids": [
+        "2115531999436050790"
+      ],
+      "id": "2115531999436050790",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2115517168108634439",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @DiPace4 @santisiri JAJAJAJAJAJAJAJA TREMENDO MOGOLICO"
+    },
+    {
+      "author_id": "1598110731039383552",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-24T13:23:59.000Z",
+      "edit_history_tweet_ids": [
+        "2113984852962005493"
+      ],
+      "id": "2113984852962005493",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 26,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113984675387457989",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@mgonto @FranGoroLoL @PelucaVirga @maxifirtman pero siiii, dale Gontoooo, va. aser un programon"
+    },
+    {
+      "author_id": "138635345",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-24T13:23:17.000Z",
+      "edit_history_tweet_ids": [
+        "2113984675387457989"
+      ],
+      "id": "2113984675387457989",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 70,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113983990571089975",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PablitoR14 @FranGoroLoL @PelucaVirga @maxifirtman es buena"
+    },
+    {
+      "author_id": "1164392917802336256",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-24T13:22:26.000Z",
+      "edit_history_tweet_ids": [
+        "2113984463369630064"
+      ],
+      "id": "2113984463369630064",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 16,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113983774421885401",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@mgonto @PelucaVirga @PablitoR14 @maxifirtman quien concha te hablo a vos adefecio? ni siquiera conteste a tu tweet, saltas a la minima, el culo sucio a mas no poder"
+    },
+    {
+      "author_id": "1598110731039383552",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-24T13:20:33.000Z",
+      "edit_history_tweet_ids": [
+        "2113983990571089975"
+      ],
+      "id": "2113983990571089975",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 74,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113983774421885401",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@mgonto @FranGoroLoL @PelucaVirga @maxifirtman invitalo a Maxi a tu programa y listo."
+    },
+    {
+      "author_id": "138635345",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-24T13:19:42.000Z",
+      "edit_history_tweet_ids": [
+        "2113983774421885401"
+      ],
+      "id": "2113983774421885401",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 101,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113983054628921357",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@FranGoroLoL @PelucaVirga @PablitoR14 @maxifirtman tuve que buscar en mi email porque no me acordaba que habíamos hablado la verdad"
+    },
+    {
+      "author_id": "1164392917802336256",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-24T13:16:50.000Z",
+      "edit_history_tweet_ids": [
+        "2113983054628921357"
+      ],
+      "id": "2113983054628921357",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 99,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113786305272492500",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @PablitoR14 @mgonto @maxifirtman estuvo buena la googleada antes de responder? te costo encontrar data"
+    },
+    {
+      "author_id": "89185161",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-24T01:21:06.000Z",
+      "edit_history_tweet_ids": [
+        "2113802933527576922"
+      ],
+      "id": "2113802933527576922",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 64,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113685907165307008",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PablitoR14 @PelucaVirga @mgonto @maxifirtman Jajajajaja decis que Pace aprendió de Maxi?! Demasiado, me tengo que ir a dormir de tanta conmoción cerebral."
+    },
+    {
+      "author_id": "22950647",
+      "conversation_id": "2113452071013773732",
+      "created_at": "2026-10-23T19:56:40.000Z",
+      "edit_history_tweet_ids": [
+        "2113721284995502294"
+      ],
+      "id": "2113721284995502294",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 20,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113609959904800796",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga Eso quisieras vos, pero, de vuelta, la evidencia empírica muestra que Inés así. De hecho minted con más seguidores es LinkedIn. La vas a tener que seguir llorando porque a mí me va bien y vos soa un fracasado que defiende empresas q ni lo juntan desde el anonimato :)"
+    },
+    {
+      "author_id": "1598110731039383552",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T17:55:31.000Z",
+      "edit_history_tweet_ids": [
+        "2113690799044956176"
+      ],
+      "id": "2113690799044956176",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1235,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113689306501886210",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@mgonto @PelucaVirga @maxifirtman Manning es muy buena también"
+    },
+    {
+      "author_id": "1598110731039383552",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T17:49:42.000Z",
+      "edit_history_tweet_ids": [
+        "2113689335455429114"
+      ],
+      "id": "2113689335455429114",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 85,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113688788295970994",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@mgonto @PelucaVirga @maxifirtman Maxi es un referente en el ámbito de mobile web, vanilla html y muchas cosas más, desde hace mucho tiempo. Es lamentable que una persona como vos, la descalifique diciendo que no te parece wow…. En fin."
+    },
+    {
+      "author_id": "138635345",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T17:49:35.000Z",
+      "edit_history_tweet_ids": [
+        "2113689306501886210"
+      ],
+      "id": "2113689306501886210",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1231,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113688619609403744",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PablitoR14 @PelucaVirga @maxifirtman la conozco. me gustaba más manning"
+    },
+    {
+      "author_id": "138635345",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T17:47:32.000Z",
+      "edit_history_tweet_ids": [
+        "2113688788295970994"
+      ],
+      "id": "2113688788295970994",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 106,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113685907165307008",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PablitoR14 @PelucaVirga @maxifirtman hacer un libro con O'Reilly no me parece wow. En que empresa trabajo y aplicó algo de lo que dice?"
+    },
+    {
+      "author_id": "1598110731039383552",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T17:46:52.000Z",
+      "edit_history_tweet_ids": [
+        "2113688619609403744"
+      ],
+      "id": "2113688619609403744",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1319,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113686883951616358",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @mgonto @maxifirtman No claro, publicar para O’Really si… seguro ni conoces esa editorial. Es genial, todo por publicar y ser la voz de los despidos. Pero e Sta bien, tiene con que."
+    },
+    {
+      "author_id": "1598110731039383552",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T17:36:05.000Z",
+      "edit_history_tweet_ids": [
+        "2113685907165307008"
+      ],
+      "id": "2113685907165307008",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9648,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113675588758036878",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @mgonto @maxifirtman Maxi saco hasta libros en O’Really. Wannabe? Por dios, tiene rango y espalda. Muchos de los unicornios seguramente aprendieron de algún lado donde el escribió…."
+    },
+    {
+      "author_id": "138635345",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T15:52:08.000Z",
+      "edit_history_tweet_ids": [
+        "2113659747081814511"
+      ],
+      "id": "2113659747081814511",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 510,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113618644207059426",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @maxifirtman exacto"
+    },
+    {
+      "author_id": "26559849",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T13:33:17.000Z",
+      "edit_history_tweet_ids": [
+        "2113624806843392115"
+      ],
+      "id": "2113624806843392115",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 44,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2099847232031735856",
+          "type": "quoted"
+        },
+        {
+          "id": "2113618644207059426",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @mgonto @maxifirtman Me da vergüenza ajena esto https://t.co/LWlgoUvvwU"
+    },
+    {
+      "author_id": "100549257",
+      "conversation_id": "2113325331763404988",
+      "created_at": "2026-10-23T12:12:46.000Z",
+      "edit_history_tweet_ids": [
+        "2113604541425893795"
+      ],
+      "id": "2113604541425893795",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 113,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113449773307187527",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @mgonto @mbeaudroit Otro nabo que proyecta, mirá lo que sos jajajajaja . Block por nabo"
+    },
+    {
+      "author_id": "22950647",
+      "conversation_id": "2113452071013773732",
+      "created_at": "2026-10-23T03:24:55.000Z",
+      "edit_history_tweet_ids": [
+        "2113471705507352946"
+      ],
+      "id": "2113471705507352946",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 243,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113452071013773732",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga Pero si tienen menos reach en redes que yo. No me lo estoy inventando, es la realidad empírica y una verdad objetiva"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "841137455566839808",
+        "name": "ciberpatrulla",
+        "username": "_ciberpatrulla"
+      },
+      {
+        "id": "1232386252449734662",
+        "name": "Ballena dinamita",
+        "username": "newbzrp"
+      },
+      {
+        "id": "1634677972979310594",
+        "name": "Fede’s intern",
+        "username": "fede_intern"
+      },
+      {
+        "id": "1888751042",
+        "name": "Stickman 🇦🇷",
+        "username": "StickmanCrow"
+      },
+      {
+        "id": "248787997",
+        "name": "ignacio",
+        "username": "penchigorila"
+      },
+      {
+        "id": "1437724084478095368",
+        "name": "Emanuel",
+        "username": "Emanuel96064576"
+      },
+      {
+        "id": "1863271735576956929",
+        "name": "León",
+        "username": "pibecosmico_ok"
+      },
+      {
+        "id": "1495818848225878024",
+        "name": "Helly Hanson",
+        "username": "HellyHanson0"
+      },
+      {
+        "id": "1076539122347634705",
+        "name": "Micha",
+        "username": "Nofabes"
+      },
+      {
+        "id": "1265523109286809603",
+        "name": "Fanel RT 🇸🇪",
+        "username": "santiago_rtt"
+      },
+      {
+        "id": "1416895824873857030",
+        "name": "Tirri",
+        "username": "TERRANCIO17"
+      },
+      {
+        "id": "1816984084339462144",
+        "name": "Cabo Shephard λ",
+        "username": "ArgShephard"
+      },
+      {
+        "id": "1887562705",
+        "name": "bulon88 🇦🇷",
+        "username": "bulon88"
+      },
+      {
+        "id": "1599949003155701761",
+        "name": "Nico 🦁",
+        "username": "randoniko"
+      },
+      {
+        "id": "1492211221772259329",
+        "name": "FedeHippie",
+        "username": "FedeHippie"
+      },
+      {
+        "id": "254291792",
+        "name": "Lady Vaga",
+        "username": "lady_vag4"
+      },
+      {
+        "id": "1853370983819681792",
+        "name": "miss cherry",
+        "username": "misscherryex"
+      },
+      {
+        "id": "844292809",
+        "name": "manuel aguero",
+        "username": "letsdoityeah"
+      },
+      {
+        "id": "1636438747683143686",
+        "name": "Cafecito",
+        "username": "cafecitok"
+      },
+      {
+        "id": "1176291949709549570",
+        "name": "Lean",
+        "username": "LeandroGonh"
+      },
+      {
+        "id": "1445138220912631813",
+        "name": "888",
+        "username": "Luisoch22471021"
+      },
+      {
+        "id": "194359706",
+        "name": "Patrick Bateman",
+        "username": "eduardgonz"
+      },
+      {
+        "id": "701536252",
+        "name": "ale",
+        "username": "elbarbadecarapa"
+      },
+      {
+        "id": "1882724783999115264",
+        "name": "Lauti 🍪",
+        "username": "lautizasjs"
+      },
+      {
+        "id": "2904745397",
+        "name": "RATING AHORA",
+        "username": "RatingAhora"
+      },
+      {
+        "id": "1129077212634898432",
+        "name": "leonidas clarence",
+        "username": "Maximil97175328"
+      },
+      {
+        "id": "4292292021",
+        "name": "La Bane 🐂 🖤",
+        "username": "lauban7ma"
+      },
+      {
+        "id": "1305543328738443264",
+        "name": "Berenjenismo 🍆",
+        "username": "notengo19866"
+      },
+      {
+        "id": "1598110731039383552",
+        "name": "Pablit0",
+        "username": "PablitoR14"
+      },
+      {
+        "id": "138635345",
+        "name": "Gonto 🤓",
+        "username": "mgonto"
+      },
+      {
+        "id": "1164392917802336256",
+        "name": "ElBasuramechanics 🇦🇷",
+        "username": "FranGoroLoL"
+      },
+      {
+        "id": "89185161",
+        "name": "GermánG",
+        "username": "shermanwarrior"
+      },
+      {
+        "id": "22950647",
+        "name": "Nita • Juana Cervio | tech & future of work",
+        "username": "eudtoxic"
+      },
+      {
+        "id": "26559849",
+        "name": "José",
+        "username": "jfroma"
+      },
+      {
+        "id": "100549257",
+        "name": "Maximiliano Firtman",
+        "username": "maxifirtman"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2126081061604282566",
+    "next_token": "b26v89c19zqg8o3juzlwtr700cp21zqvekt4c32m3y7i5",
+    "oldest_id": "2113471705507352946",
+    "result_count": 48
+  }
+}

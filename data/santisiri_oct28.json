@@ -1,0 +1,387 @@
+{
+  "data": [
+    {
+      "author_id": "9321342",
+      "conversation_id": "2115483608559284299",
+      "created_at": "2026-10-28T21:58:36.000Z",
+      "edit_history_tweet_ids": [
+        "2115563912783659132"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "166799115",
+            "start": 0,
+            "username": "danyscht"
+          },
+          {
+            "end": 24,
+            "id": "1003049219131920386",
+            "start": 10,
+            "username": "OfeFernandez_"
+          }
+        ]
+      },
+      "id": "2115563912783659132",
+      "in_reply_to_user_id": "166799115",
+      "referenced_tweets": [
+        {
+          "id": "2115483608559284299",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@danyscht @OfeFernandez_ bravo dany!!!"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "2115507179654455543",
+      "created_at": "2026-10-28T18:52:04.000Z",
+      "edit_history_tweet_ids": [
+        "2115516967214084526"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "2792117080",
+            "start": 0,
+            "username": "DiPace4"
+          }
+        ]
+      },
+      "id": "2115516967214084526",
+      "in_reply_to_user_id": "2792117080",
+      "referenced_tweets": [
+        {
+          "id": "2115507179654455543",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@DiPace4 un lujo la charla toda esta mañana!"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "2115516921471021230",
+      "created_at": "2026-10-28T18:51:53.000Z",
+      "edit_history_tweet_ids": [
+        "2115516921471021230"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 25,
+            "start": 13,
+            "tag": "Conferencia"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 11,
+            "id": "2792117080",
+            "start": 3,
+            "username": "DiPace4"
+          },
+          {
+            "end": 66,
+            "id": "9321342",
+            "start": 56,
+            "username": "santisiri"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/xzaQI3GHY8",
+            "end": 97,
+            "expanded_url": "https://x.com/DiPace4/status/2115507179654455543/photo/1",
+            "media_key": "3_2115507162059313152",
+            "start": 74,
+            "url": "https://t.co/xzaQI3GHY8"
+          }
+        ]
+      },
+      "id": "2115516921471021230",
+      "referenced_tweets": [
+        {
+          "id": "2115507179654455543",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @DiPace4: #Conferencia \nDel otro lado del charco con @santisiri Bo!!🇺🇾 https://t.co/xzaQI3GHY8"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "2115421437544542658",
+      "created_at": "2026-10-28T12:32:27.000Z",
+      "edit_history_tweet_ids": [
+        "2115421437544542658"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 60,
+            "id": "1494784093783052295",
+            "start": 47,
+            "username": "elprimerfeca"
+          },
+          {
+            "end": 98,
+            "id": "1629262433293422594",
+            "start": 87,
+            "username": "santisairi"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/elprimerfeca/s…",
+            "end": 137,
+            "expanded_url": "https://twitter.com/elprimerfeca/status/2115073804724502675",
+            "start": 114,
+            "url": "https://t.co/Mry5xycTDy"
+          }
+        ]
+      },
+      "id": "2115421437544542658",
+      "referenced_tweets": [
+        {
+          "id": "2115073804724502675",
+          "type": "quoted"
+        }
+      ],
+      "text": "particularmente asombrado con que la cuenta de @elprimerfeca haya decidido consultar a @santisairi por este tema. https://t.co/Mry5xycTDy"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "2113661244745961663",
+      "created_at": "2026-10-28T12:11:06.000Z",
+      "edit_history_tweet_ids": [
+        "2115416063697662191"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "66912206",
+            "start": 0,
+            "username": "diegoborys"
+          },
+          {
+            "end": 25,
+            "id": "1494784093783052295",
+            "start": 12,
+            "username": "elprimerfeca"
+          }
+        ]
+      },
+      "id": "2115416063697662191",
+      "in_reply_to_user_id": "66912206",
+      "referenced_tweets": [
+        {
+          "id": "2115415121212154274",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@diegoborys @elprimerfeca gracias loco! 🫶"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "2115390689110347874",
+      "created_at": "2026-10-28T10:30:16.000Z",
+      "edit_history_tweet_ids": [
+        "2115390689110347874"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "1494784093783052295",
+            "start": 3,
+            "username": "elprimerfeca"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/WArkrxViVM",
+            "end": 90,
+            "expanded_url": "https://x.com/elprimerfeca/status/2115389066728366247/video/1",
+            "media_key": "7_2115389050018242560",
+            "start": 67,
+            "url": "https://t.co/WArkrxViVM"
+          }
+        ]
+      },
+      "id": "2115390689110347874",
+      "referenced_tweets": [
+        {
+          "id": "2115389066728366247",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @elprimerfeca: Mbappé, Mao y la disculpa tras un meme futbolero https://t.co/WArkrxViVM"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "2115387232832143817",
+      "created_at": "2026-10-28T10:16:32.000Z",
+      "edit_history_tweet_ids": [
+        "2115387232832143817"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "1494784093783052295",
+            "start": 3,
+            "username": "elprimerfeca"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/13vYTlzjx8",
+            "end": 90,
+            "expanded_url": "https://x.com/elprimerfeca/status/2115383786233847822/video/1",
+            "media_key": "7_2115383769670541312",
+            "start": 67,
+            "url": "https://t.co/13vYTlzjx8"
+          }
+        ]
+      },
+      "id": "2115387232832143817",
+      "referenced_tweets": [
+        {
+          "id": "2115383786233847822",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @elprimerfeca: Genie 4: el anuncio de Google y la demo de Santi https://t.co/13vYTlzjx8"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "2115292736022573125",
+      "created_at": "2026-10-28T04:01:03.000Z",
+      "edit_history_tweet_ids": [
+        "2115292736022573125"
+      ],
+      "entities": {
+        "cashtags": [
+          {
+            "end": 32,
+            "start": 26,
+            "tag": "LIBRA"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 12,
+            "id": "831024505",
+            "start": 3,
+            "username": "eugetale"
+          }
+        ]
+      },
+      "id": "2115292736022573125",
+      "referenced_tweets": [
+        {
+          "id": "2115260271677645094",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @eugetale: En la causa $LIBRA el juez sobreseyó a los once investigados sin que ninguno fuera citado a indagatoria. El fiscal pidió el c…"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "2115256754342953404",
+      "created_at": "2026-10-28T01:38:04.000Z",
+      "edit_history_tweet_ids": [
+        "2115256754342953404"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/homi3kh/status…",
+            "end": 62,
+            "expanded_url": "https://twitter.com/homi3kh/status/2115053648682308058",
+            "start": 39,
+            "url": "https://t.co/GvzxOiFXog"
+          }
+        ]
+      },
+      "id": "2115256754342953404",
+      "referenced_tweets": [
+        {
+          "id": "2115053648682308058",
+          "type": "quoted"
+        }
+      ],
+      "text": "estoy realmente desorientado con esto. https://t.co/GvzxOiFXog"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "2115230451644399636",
+      "created_at": "2026-10-28T00:38:53.000Z",
+      "edit_history_tweet_ids": [
+        "2115241860079731175"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "14139667",
+            "start": 0,
+            "username": "hernaez"
+          }
+        ]
+      },
+      "id": "2115241860079731175",
+      "in_reply_to_user_id": "14139667",
+      "referenced_tweets": [
+        {
+          "id": "2115230451644399636",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@hernaez boludo me está estallando la cabeza"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "2115238934015877301",
+      "created_at": "2026-10-28T00:27:15.000Z",
+      "edit_history_tweet_ids": [
+        "2115238934015877301"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "3199745285",
+            "start": 3,
+            "username": "juampitech"
+          }
+        ]
+      },
+      "id": "2115238934015877301",
+      "referenced_tweets": [
+        {
+          "id": "2115221024337805405",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @juampitech: YC is literally telling where are they going to deploy money\n\n1. Company Brain: turn company rules into skills AI agents ca…"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "9321342",
+        "name": "santi",
+        "username": "santisiri"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2115563912783659132",
+    "next_token": "b26v89c19zqg8o3juzlxny48oq26k0st9j62hfsw25it9",
+    "oldest_id": "2115238934015877301",
+    "result_count": 11
+  }
+}

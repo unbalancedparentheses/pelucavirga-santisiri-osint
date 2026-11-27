@@ -1,0 +1,15 @@
+[
+  {
+    "target": "https://raw.githubusercontent.com/unbalancedparentheses/pelucavirga-santisiri-osint/snapshot-2026-11-27/archive/pelucavirga_all_tweets.md",
+    "error": "The read operation timed out"
+  },
+  {
+    "target": "https://raw.githubusercontent.com/unbalancedparentheses/pelucavirga-santisiri-osint/snapshot-2026-11-27/archive/SHA256SUMS.txt",
+    "status": 200,
+    "wayback_url": "https://web.archive.org/web/20261127194625/https://raw.githubusercontent.com/unbalancedparentheses/pelucavirga-santisiri-osint/snapshot-2026-11-27/archive/SHA256SUMS.txt"
+  },
+  {
+    "target": "https://github.com/unbalancedparentheses/pelucavirga-santisiri-osint",
+    "error": "The read operation timed out"
+  }
+]

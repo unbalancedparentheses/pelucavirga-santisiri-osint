@@ -1,0 +1,1272 @@
+{
+  "data": [
+    {
+      "author_id": "9321342",
+      "conversation_id": "1977895670796144647",
+      "created_at": "2025-10-14T01:06:38.000Z",
+      "edit_history_tweet_ids": [
+        "1977903843640856794"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1634677972979310594",
+            "start": 0,
+            "username": "fede_intern"
+          },
+          {
+            "end": 26,
+            "id": "1938761390149484544",
+            "start": 13,
+            "username": "leanEthereum"
+          },
+          {
+            "end": 41,
+            "id": "374142251",
+            "start": 27,
+            "username": "ingenieriauba"
+          },
+          {
+            "end": 54,
+            "id": "584148959",
+            "start": 42,
+            "username": "Exactas_UBA"
+          },
+          {
+            "end": 60,
+            "id": "28913214",
+            "start": 55,
+            "username": "ITBA"
+          }
+        ]
+      },
+      "id": "1977903843640856794",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1026,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "1977900284828324348",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@fede_intern @leanEthereum @ingenieriauba @Exactas_UBA @ITBA es el tuit con más alta entropía que leí en todo el año. 🙌"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1984020368604958944",
+      "created_at": "2025-10-30T22:11:31.000Z",
+      "edit_history_tweet_ids": [
+        "1984020368604958944"
+      ],
+      "id": "1984020368604958944",
+      "note_tweet": {
+        "text": "recibo muchos mensajes disciplinantes, gente diciéndome qué tengo que pensar, qué puedo decir, de qué lado tengo que estar. como si ser libre fuera una falta de respeto. como si no pensar igual fuera una traición. y no, no pienso caer en ese juego de mierda donde todo es ellos o nosotros, donde no se puede criticar al gobierno sin que te digan gorila, ni apoyarlo sin que te digan fanático. ese juego binario, esa trampa que convierte la conversación en campo de batalla, no me representa.\n\ntengo un sueño, pero también una bronca. no me banco a los bullies, los altaneros, los prepotentes. los que usan las redes para disciplinar, para señalar, para silenciar. los que manipulan a los más pibes, los que instalan una cultura de miedo donde pensar distinto cuesta caro. los que persiguen al otro, al que no encaja, al que no se arrodilla.\n\nno me banco a los que se creen puros mientras insultan a media sociedad. a los que acusan a la izquierda de todos los males pero callan cuando los suyos violan o matan. a los que se esconden cuando las papas queman. a los que tienen miedo de hablar por perder una pauta, una amistad, un privilegio.\n\ntengo un sueño, sí. un sueño donde se pueda disentir sin ser odiado. donde la libertad no dependa de a quién votás. donde la palabra valga más que el aplauso del bando. y hasta que eso pase, no pienso callarme. porque no me banco más a las putas del poder — de un lado o del otro. abrazo."
+      },
+      "public_metrics": {
+        "bookmark_count": 7,
+        "impression_count": 43639,
+        "like_count": 176,
+        "quote_count": 2,
+        "reply_count": 40,
+        "retweet_count": 8
+      },
+      "text": "recibo muchos mensajes disciplinantes, gente diciéndome qué tengo que pensar, qué puedo decir, de qué lado tengo que estar. como si ser libre fuera una falta de respeto. como si no pensar igual fuera una traición. y no, no pienso caer en ese juego de mierda donde todo es ellos o"
+    },
+    {
+      "author_id": "1634677972979310594",
+      "conversation_id": "1984058317698666542",
+      "created_at": "2025-10-31T00:42:19.000Z",
+      "edit_history_tweet_ids": [
+        "1984058317698666542"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 117,
+            "id": "9321342",
+            "start": 107,
+            "username": "santisiri"
+          },
+          {
+            "end": 148,
+            "id": "15741523",
+            "start": 132,
+            "username": "marcos_galperin"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/santisiri/stat…",
+            "end": 301,
+            "expanded_url": "https://twitter.com/santisiri/status/1984020368604958944",
+            "start": 278,
+            "url": "https://t.co/Az4I9I6M3Y"
+          }
+        ]
+      },
+      "id": "1984058317698666542",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 117,
+              "id": "9321342",
+              "start": 107,
+              "username": "santisiri"
+            },
+            {
+              "end": 148,
+              "id": "15741523",
+              "start": 132,
+              "username": "marcos_galperin"
+            },
+            {
+              "end": 545,
+              "id": "1785388314981212160",
+              "start": 531,
+              "username": "crecimientoar"
+            }
+          ]
+        },
+        "text": "Entiendo perfectamente por qué tanto en el mundo libertario como en el peronista piensan lo que piensan de @santisiri. Coincido con @marcos_galperin.\n\nHay gente que nunca se hace cargo de lo que dice: muestran una cara en público y otra en privado. Nosotros no necesitamos eso. Construimos, decimos lo que pensamos, y tenemos peso propio por nuestro trabajo.\n\nSantiago Siri en privado te elogia, te dice que estás “haciendo el trabajo de Dios” y después por afuera te critica. No tengo problema en mostrar lo que conversamos sobre @crecimientoar.\n\nAlgunos construimos en el corazón de inteligencia artificial y crypto. Otros viven de vender humo.\n\nBuena suerte influyendo en la política argentina Santiago."
+      },
+      "public_metrics": {
+        "bookmark_count": 23,
+        "impression_count": 27474,
+        "like_count": 123,
+        "quote_count": 0,
+        "reply_count": 12,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "1984020368604958944",
+          "type": "quoted"
+        }
+      ],
+      "text": "Entiendo perfectamente por qué tanto en el mundo libertario como en el peronista piensan lo que piensan de @santisiri. Coincido con @marcos_galperin.\n\nHay gente que nunca se hace cargo de lo que dice: muestran una cara en público y otra en privado. Nosotros no necesitamos eso. https://t.co/Az4I9I6M3Y"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1984058317698666542",
+      "created_at": "2025-10-31T00:46:32.000Z",
+      "edit_history_tweet_ids": [
+        "1984059378761134261"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1634677972979310594",
+            "start": 0,
+            "username": "fede_intern"
+          },
+          {
+            "end": 29,
+            "id": "15741523",
+            "start": 13,
+            "username": "marcos_galperin"
+          }
+        ]
+      },
+      "id": "1984059378761134261",
+      "note_tweet": {
+        "entities": {
+          "cashtags": [
+            {
+              "end": 530,
+              "start": 524,
+              "tag": "libra"
+            }
+          ]
+        },
+        "text": "mostra todo lo que quieras fede, me parecia que elogiarte por lo que habías contribuido a la UBA y las cosas que venis haciendo en cripto era algo muy valioso. mostra incluso los audios y todas las conversaciones que tuvimos.\n\nme parece lamentable que nuevamente busques farmear atención haciendo drama público en redes cuando precisamente si te escribo es para que podamos conversar.\n\nte dije claro en todos los mensajes: no entiendo porque buscas atacar a gente que realmente construye y embarras la cancha comparando con $libra cuando sabes que esto no tiene nada que ver."
+      },
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2952,
+        "like_count": 28,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1984058317698666542",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@fede_intern @marcos_galperin mostra todo lo que quieras fede, me parecia que elogiarte por lo que habías contribuido a la UBA y las cosas que venis haciendo en cripto era algo muy valioso. mostra incluso los audios y todas las conversaciones que tuvimos.\n\nme parece lamentable que nuevamente busques farmear"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1984058317698666542",
+      "created_at": "2025-10-31T00:57:18.000Z",
+      "edit_history_tweet_ids": [
+        "1984062086276645184"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1634677972979310594",
+            "start": 0,
+            "username": "fede_intern"
+          },
+          {
+            "end": 29,
+            "id": "15741523",
+            "start": 13,
+            "username": "marcos_galperin"
+          }
+        ]
+      },
+      "id": "1984062086276645184",
+      "note_tweet": {
+        "text": "estamos en etapas de la vida distintas fede. conozco prácticamente a todos los ceos, fundadores, politicos, locales o internacionales, de cripto o inteligencia artificial, hackers o business, de mi generación y no tanto. con muchos tengo trato cotidiano y los ayudo desde mi lugar sin pedir nada a cambio. \n\nlos agrandados como vos no me impresionan.. pensé que manejabas algo más de humildad, evidentemente se te suben rápido a la cabeza las cosas y preferís actuar como diva en las redes en lugar de hablar frontalmente con la gente que quiere darte una mano.\n\nlo unico que me interesa es que argentina 🇦🇷 pueda crecer su industria tecnológica. me queda claro la razón que tenían los que me dijeron que sos un attention whore."
+      },
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2094,
+        "like_count": 29,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1984059740784357549",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@fede_intern @marcos_galperin estamos en etapas de la vida distintas fede. conozco prácticamente a todos los ceos, fundadores, politicos, locales o internacionales, de cripto o inteligencia artificial, hackers o business, de mi generación y no tanto. con muchos tengo trato cotidiano y los ayudo desde mi lugar"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1984058317698666542",
+      "created_at": "2025-10-31T01:03:53.000Z",
+      "edit_history_tweet_ids": [
+        "1984063745388163358"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1634677972979310594",
+            "start": 0,
+            "username": "fede_intern"
+          },
+          {
+            "end": 29,
+            "id": "15741523",
+            "start": 13,
+            "username": "marcos_galperin"
+          }
+        ]
+      },
+      "id": "1984063745388163358",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 290,
+              "id": "1785388314981212160",
+              "start": 276,
+              "username": "crecimientoar"
+            }
+          ]
+        },
+        "text": "si, tengo claro que tenes la edad mental de un adolescente y no me interesa en lo más minimo tu flexing de chico genio que todavía no comprende la naturaleza de manejarse con respeto entre pares. \n\nlo que estás haciendo conmigo es el mismo playbook patético que aplicaste con @crecimientoar de querer sacar los trapitos al sol cuando todos te estamos extendiendo una linea para conversar las cosas en los lugares que corresponden. \n\nsos un arribista a todo esto que piensa que para mi, que soy padre y tengo familia, estoy preocupado por lo que le pasa a tu triste ego inflado. necesitás un baño de humildad. la plata vuelve boludo a muchos y lo vi muchas veces en 25 años de carrera."
+      },
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1949,
+        "like_count": 41,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1984062835446678013",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@fede_intern @marcos_galperin si, tengo claro que tenes la edad mental de un adolescente y no me interesa en lo más minimo tu flexing de chico genio que todavía no comprende la naturaleza de manejarse con respeto entre pares. \n\nlo que estás haciendo conmigo es el mismo playbook patético que aplicaste con"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1987656209978036353",
+      "created_at": "2025-11-10T00:21:46.000Z",
+      "edit_history_tweet_ids": [
+        "1987677023171465232"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1634677972979310594",
+            "start": 0,
+            "username": "fede_intern"
+          },
+          {
+            "end": 27,
+            "id": "1785388314981212160",
+            "start": 13,
+            "username": "crecimientoar"
+          }
+        ]
+      },
+      "id": "1987677023171465232",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6637,
+        "like_count": 15,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1987656209978036353",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@fede_intern @crecimientoar tbh all i'm getting from that word salad is that you are paying influencers to promote your bullshit agenda. it's lame af."
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1987656209978036353",
+      "created_at": "2025-11-10T00:26:32.000Z",
+      "edit_history_tweet_ids": [
+        "1987678225384747146"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1634677972979310594",
+            "start": 0,
+            "username": "fede_intern"
+          },
+          {
+            "end": 27,
+            "id": "1785388314981212160",
+            "start": 13,
+            "username": "crecimientoar"
+          }
+        ]
+      },
+      "id": "1987678225384747146",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 931,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1987678047261106437",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@fede_intern @crecimientoar i know that for a fact, no te hagas el boludo."
+    },
+    {
+      "author_id": "1634677972979310594",
+      "conversation_id": "1987656209978036353",
+      "created_at": "2025-11-10T01:22:43.000Z",
+      "edit_history_tweet_ids": [
+        "1987692363255312540"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "9321342",
+            "start": 0,
+            "username": "santisiri"
+          },
+          {
+            "end": 25,
+            "id": "1785388314981212160",
+            "start": 11,
+            "username": "crecimientoar"
+          }
+        ]
+      },
+      "id": "1987692363255312540",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 594,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1987678225384747146",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@santisiri @crecimientoar como dije por teléfono si me vas a decir que le pago a periodistas anímate a decírmelo en la cara. no tengo ningún problema con vos pero no voy a aceptar que digas eso."
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1987656209978036353",
+      "created_at": "2025-11-10T01:24:35.000Z",
+      "edit_history_tweet_ids": [
+        "1987692830953763168"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1634677972979310594",
+            "start": 0,
+            "username": "fede_intern"
+          },
+          {
+            "end": 27,
+            "id": "1785388314981212160",
+            "start": 13,
+            "username": "crecimientoar"
+          },
+          {
+            "end": 92,
+            "id": "1287938867346190341",
+            "start": 85,
+            "username": "421Net"
+          }
+        ]
+      },
+      "id": "1987692830953763168",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 608,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1987692363255312540",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@fede_intern @crecimientoar como te dije por teléfono, todo sabemos que sos socio de @421Net y este tema salta por gente vinculada a tu medio, no por actores ajenos a tus intereses. el resto lo seguimos charlando café de por medio."
+    },
+    {
+      "author_id": "1634677972979310594",
+      "conversation_id": "1987656209978036353",
+      "created_at": "2025-11-10T01:48:44.000Z",
+      "edit_history_tweet_ids": [
+        "1987698909762785716"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "9321342",
+            "start": 0,
+            "username": "santisiri"
+          },
+          {
+            "end": 25,
+            "id": "1785388314981212160",
+            "start": 11,
+            "username": "crecimientoar"
+          },
+          {
+            "end": 33,
+            "id": "1287938867346190341",
+            "start": 26,
+            "username": "421Net"
+          },
+          {
+            "end": 49,
+            "id": "594128885",
+            "start": 34,
+            "username": "realjuanruocco"
+          }
+        ]
+      },
+      "id": "1987698909762785716",
+      "note_tweet": {
+        "text": "todo bien con crecimiento. invertimos en varios startups de ahí. levantar plata en panamá para luego hacer lobby y hacer una zona económica especial y lanzar un token es algo muy diferente a todo lo que acabas de decir. es literal buscar hacer plata traficando influencias y cambiando legislación que tiene que ser decidida por representantes del pueblo argentino."
+      },
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 429,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1987694396825829384",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@santisiri @crecimientoar @421Net @realjuanruocco todo bien con crecimiento. invertimos en varios startups de ahí. levantar plata en panamá para luego hacer lobby y hacer una zona económica especial y lanzar un token es algo muy diferente a todo lo que acabas de decir. es literal buscar hacer plata traficando influencias y"
+    },
+    {
+      "author_id": "1634677972979310594",
+      "conversation_id": "1993102088302116932",
+      "created_at": "2025-11-24T23:39:02.000Z",
+      "edit_history_tweet_ids": [
+        "1993102088302116932"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/fjqDaSheXH",
+            "end": 295,
+            "expanded_url": "https://x.com/fede_intern/status/1993102088302116932/photo/1",
+            "media_key": "3_1993102077870972929",
+            "start": 272,
+            "url": "https://t.co/fjqDaSheXH"
+          },
+          {
+            "display_url": "x.com/julitolopez/st…",
+            "end": 319,
+            "expanded_url": "https://twitter.com/julitolopez/status/1992788379839475724",
+            "start": 296,
+            "url": "https://t.co/68KxGSXNGp"
+          }
+        ]
+      },
+      "id": "1993102088302116932",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 363,
+              "id": "9321342",
+              "start": 353,
+              "username": "santisiri"
+            }
+          ]
+        },
+        "text": "Now that Devconnect is over, I can speak more openly about a few things. The main divide, both in Argentina and globally, in crypto and in AI, is between people who are trying to build real value for society and people who are trying to extract rents from it. Most of the discussions around Devconnect revolved around that tension.\n\nCheck this tweet by @santisiri: \"We continue giving live prompting talks where we invent a startup in 30 minutes using all the artificial intelligences on the market. Yesterday we included one on robotics made in Argentina 🇦🇷 to compete in the new wave of domestic robots.\"\n\nHow can somebody say this? It’s obvious it’s not serious. It’s almost like a joke to founders and technical people.\n\nMany people in Ethereum and in crypto confuse an industry to build with their family. You can, and should, make friends through your work, but the moment you start defending your friends when they say things like this, you need to stop and ask yourself what you’re actually supporting.\n\nA startup every 30 minutes 🙄😂."
+      },
+      "public_metrics": {
+        "bookmark_count": 245,
+        "impression_count": 591689,
+        "like_count": 2370,
+        "quote_count": 46,
+        "reply_count": 155,
+        "retweet_count": 183
+      },
+      "referenced_tweets": [
+        {
+          "id": "1992788379839475724",
+          "type": "quoted"
+        }
+      ],
+      "text": "Now that Devconnect is over, I can speak more openly about a few things. The main divide, both in Argentina and globally, in crypto and in AI, is between people who are trying to build real value for society and people who are trying to extract rents from it. Most of the https://t.co/fjqDaSheXH https://t.co/68KxGSXNGp"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1993135444419396099",
+      "created_at": "2025-11-25T02:28:42.000Z",
+      "edit_history_tweet_ids": [
+        "1993144785075327381"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "48153465",
+            "start": 0,
+            "username": "DBrezxit"
+          }
+        ]
+      },
+      "id": "1993144785075327381",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 302,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "1993144465847161305",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@DBrezxit el tema con carrone es que el es violento fuera de tuiter también. lo van a terminar padeciendo al final todos los que se asocien con el tarde o temprano."
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1993835924879495414",
+      "created_at": "2025-11-27T00:25:42.000Z",
+      "edit_history_tweet_ids": [
+        "1993838609812648016"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 39,
+            "id": "1067470728486895616",
+            "start": 26,
+            "username": "class_lambda"
+          }
+        ]
+      },
+      "id": "1993838609812648016",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 279,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@martina_cantaro “partner @class_lambda” — sorry but you can easily check my github. and i can easily demonstrate you work for a psychopath."
+    },
+    {
+      "author_id": "1634677972979310594",
+      "conversation_id": "1993852168252637482",
+      "created_at": "2025-11-27T01:19:35.000Z",
+      "edit_history_tweet_ids": [
+        "1993851579858870411",
+        "1993852168252637482"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 56,
+            "id": "9321342",
+            "start": 46,
+            "username": "santisiri"
+          },
+          {
+            "end": 157,
+            "id": "1013526003015184385",
+            "start": 148,
+            "username": "EFDevcon"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/Mtf5rBF5Ba",
+            "end": 300,
+            "expanded_url": "https://x.com/fede_intern/status/1993852168252637482/photo/1",
+            "media_key": "3_1993852160572813312",
+            "start": 277,
+            "url": "https://t.co/Mtf5rBF5Ba"
+          },
+          {
+            "display_url": "x.com/fede_intern/st…",
+            "end": 324,
+            "expanded_url": "https://twitter.com/fede_intern/status/1993102088302116932",
+            "start": 301,
+            "url": "https://t.co/UiHjzUMAtL"
+          }
+        ]
+      },
+      "id": "1993852168252637482",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 56,
+              "id": "9321342",
+              "start": 46,
+              "username": "santisiri"
+            },
+            {
+              "end": 157,
+              "id": "1013526003015184385",
+              "start": 148,
+              "username": "EFDevcon"
+            },
+            {
+              "end": 1127,
+              "id": "9321342",
+              "start": 1117,
+              "username": "santisiri"
+            },
+            {
+              "end": 1271,
+              "id": "1534199640148647936",
+              "start": 1261,
+              "username": "mazda_BTC"
+            },
+            {
+              "end": 1326,
+              "id": "9321342",
+              "start": 1316,
+              "username": "santisiri"
+            }
+          ]
+        },
+        "text": "I honestly cannot understand what I’m seeing. @santisiri is now posting racist comments. Over the last days the community made a real effort during @EFDevcon to show that the only people behaving in a racist way were a few anonymous accounts, and that Argentines are, in fact, welcoming and respectful. While everyone else tried to deescalate and act responsibly, he decides now to post openly racist remarks as if it were something harmless.\n\nThis also exposes a broader issue. The Ethereum community often says it wants to avoid king making, but in practice it keeps doing it. It elevates the wrong local figures, gives them a platform at conferences, and treats them as representatives of an entire ecosystem without any real due diligence. These choices have consequences. If we want Ethereum to grow in Latin America and be taken seriously, we need to hold higher standards for who is put forward as a voice of the community. Check who are the ones that keep building for the next decade in the region to better understand the debates that existed before Devcon and that will still exists.\n\ntranslation:\n[santi (@santisiri):\n“I think I’m finally getting over a strange virus that had me coughing since Devconnect… I’m not the only one, right?”\n\nMazda_100 (@mazda_BTC):\n“The Caribbean or African virus.”\n\nsanti (@santisiri):\npicture.]\n\nYou are the only virus Siri for comments like this. I hope you are banned from the next conference."
+      },
+      "public_metrics": {
+        "bookmark_count": 217,
+        "impression_count": 426568,
+        "like_count": 1911,
+        "quote_count": 59,
+        "reply_count": 172,
+        "retweet_count": 119
+      },
+      "referenced_tweets": [
+        {
+          "id": "1993102088302116932",
+          "type": "quoted"
+        }
+      ],
+      "text": "I honestly cannot understand what I’m seeing. @santisiri is now posting racist comments. Over the last days the community made a real effort during @EFDevcon to show that the only people behaving in a racist way were a few anonymous accounts, and that Argentines are, in fact, https://t.co/Mtf5rBF5Ba https://t.co/UiHjzUMAtL"
+    },
+    {
+      "author_id": "1634677972979310594",
+      "conversation_id": "1994084542521417865",
+      "created_at": "2025-11-27T16:42:57.000Z",
+      "edit_history_tweet_ids": [
+        "1994084542521417865"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "9321342",
+            "start": 5,
+            "username": "santisiri"
+          }
+        ]
+      },
+      "id": "1994084542521417865",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "9321342",
+              "start": 5,
+              "username": "santisiri"
+            }
+          ]
+        },
+        "text": "Siri @santisiri, whenever you want, we can set up a public debate about technology on any major streaming channel in Argentina.\n\nI think your work is a joke and that you should be removed from any position of influence in the Argentine tech media. You haven’t built anything real, your technical opinions are consistently wrong in AI/crypto, and now you’re openly racist.\n\nPick the time and place. If any media outlet wants to host it, feel free to contact him or me."
+      },
+      "public_metrics": {
+        "bookmark_count": 74,
+        "impression_count": 143144,
+        "like_count": 1713,
+        "quote_count": 40,
+        "reply_count": 97,
+        "retweet_count": 122
+      },
+      "text": "Siri @santisiri, whenever you want, we can set up a public debate about technology on any major streaming channel in Argentina.\n\nI think your work is a joke and that you should be removed from any position of influence in the Argentine tech media. You haven’t built anything real,"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1994089708725411937",
+      "created_at": "2025-11-27T17:03:29.000Z",
+      "edit_history_tweet_ids": [
+        "1994089708725411937"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 136,
+            "id": "1634677972979310594",
+            "start": 124,
+            "username": "fede_intern"
+          },
+          {
+            "end": 243,
+            "id": "1785388314981212160",
+            "start": 229,
+            "username": "crecimientoar"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/NEhgYjL5lI",
+            "end": 302,
+            "expanded_url": "https://x.com/santisiri/status/1994089708725411937/photo/1",
+            "media_key": "3_1994089701158821889",
+            "start": 279,
+            "url": "https://t.co/NEhgYjL5lI"
+          }
+        ]
+      },
+      "id": "1994089708725411937",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 136,
+              "id": "1634677972979310594",
+              "start": 124,
+              "username": "fede_intern"
+            },
+            {
+              "end": 243,
+              "id": "1785388314981212160",
+              "start": 229,
+              "username": "crecimientoar"
+            },
+            {
+              "end": 558,
+              "id": "1785388314981212160",
+              "start": 544,
+              "username": "crecimientoar"
+            },
+            {
+              "end": 741,
+              "id": "15461779",
+              "start": 731,
+              "username": "juanbenet"
+            }
+          ]
+        },
+        "text": "given that he keeps publicly attacking me on social media and distorting my words, i want to clearly state my impression of @fede_intern.\n\nin recent weeks, i tried to engage respectfully after his public and unfounded attacks on @crecimientoar. when i spoke with him directly to understand his motivations, there was no solid reasoning behind his position. we all know there are things that can be improved — explaining a token warrant, formalizing a civil association, and so on — but the fact that he launched a public smear campaign against @crecimientoar without even attempting a private conversation speaks for itself.\n\nwhat i did notice was a personal pattern: a constant need to compare himself with others — he disparaged @juanbenet despite having met him for barely ten minutes in his life, and then did the same with me despite not knowing me at all. many people across the tech ecosystem have shared similar experiences: if you’re not aligned with him, he immediately sees you as an adversary. this dynamic creates a toxic environment that harms everyone.\n\nthe situation became unacceptable on the night of november 9th, when he called my home at midnight with direct threats, repeatedly asking for my address and saying things like “i’ll be waiting for you at the corner”, “i’m going to beat the shit out of you”, and “i’ll show you what kind of man i am”. i have a nine-month-old baby and a sick partner at home — receiving a call like that is not a trivial matter; it represents a real risk to my family. in 25 years of work, including time in politics, i’ve never experienced anything like this.\n\nif there’s anyone who shouldn’t be allowed to have a public voice in the argentine ecosystem is federico carrone and his mob-like intimidation tactics. \n\ni am willing to debate you anytime, anywhere and ill gladly expose the kind of person you are for everyone to see."
+      },
+      "public_metrics": {
+        "bookmark_count": 28,
+        "impression_count": 36149,
+        "like_count": 82,
+        "quote_count": 5,
+        "reply_count": 49,
+        "retweet_count": 2
+      },
+      "text": "given that he keeps publicly attacking me on social media and distorting my words, i want to clearly state my impression of @fede_intern.\n\nin recent weeks, i tried to engage respectfully after his public and unfounded attacks on @crecimientoar. when i spoke with him directly to https://t.co/NEhgYjL5lI"
+    },
+    {
+      "author_id": "1634677972979310594",
+      "conversation_id": "1994093570173882401",
+      "created_at": "2025-11-27T17:18:50.000Z",
+      "edit_history_tweet_ids": [
+        "1994093570173882401"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/hlIJIpuHXn",
+            "end": 304,
+            "expanded_url": "https://x.com/fede_intern/status/1994093570173882401/photo/1",
+            "media_key": "3_1994093563601121281",
+            "start": 281,
+            "url": "https://t.co/hlIJIpuHXn"
+          }
+        ]
+      },
+      "id": "1994093570173882401",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 425,
+              "id": "15741523",
+              "start": 409,
+              "username": "marcos_galperin"
+            }
+          ]
+        },
+        "text": "Siri you called me gay and you laughed about me not having kids and the fact that I have a picture with flowers and my dog. Yes, I did say I would punch you if you said that to my face. I’m proud of that. Welcome to Argentina and LATAM. If you insult me things have a consequence. It seems many people do want to fight you since you are openly racist and a known scammer. You recently had a public fight with @marcos_galperin, one of our best founders in Argentina, you called to remove Milei from the goverment and the left hates you too.\n\nLet’s take this to a public debate, boxing fight or legal fight. You chose the arena. I told you I won’t forget you throwing random punches to me and my company. I will proudly punch you in any arena you chose. \n\nNo arruges cositorto cheto, plántate."
+      },
+      "public_metrics": {
+        "bookmark_count": 55,
+        "impression_count": 206754,
+        "like_count": 650,
+        "quote_count": 30,
+        "reply_count": 87,
+        "retweet_count": 22
+      },
+      "text": "Siri you called me gay and you laughed about me not having kids and the fact that I have a picture with flowers and my dog. Yes, I did say I would punch you if you said that to my face. I’m proud of that. Welcome to Argentina and LATAM. If you insult me things have a consequence. https://t.co/hlIJIpuHXn"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1994148294260305998",
+      "created_at": "2025-11-27T20:56:17.000Z",
+      "edit_history_tweet_ids": [
+        "1994148294260305998"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/piDnxhJ9ov",
+            "end": 293,
+            "expanded_url": "https://x.com/santisiri/status/1994148294260305998/video/1",
+            "media_key": "13_1994148165675601920",
+            "start": 270,
+            "url": "https://t.co/piDnxhJ9ov"
+          }
+        ]
+      },
+      "id": "1994148294260305998",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 351,
+              "id": "1634677972979310594",
+              "start": 339,
+              "username": "fede_intern"
+            },
+            {
+              "end": 419,
+              "id": "1785388314981212160",
+              "start": 405,
+              "username": "crecimientoar"
+            },
+            {
+              "end": 996,
+              "id": "1536344987276759042",
+              "start": 988,
+              "username": "0xThiru"
+            }
+          ]
+        },
+        "text": "hago este tuit para pedir disculpas por el chiste que hice antes. fue un chiste malo, sin gracia hecho al pasar, y lamento sinceramente si alguien se sintió ofendido. nada de lo que dije refleja quién soy ni cómo pienso. \n\nlo que está pasando ahora es que algunos están aprovechando una lectura maliciosa para pegar y difamar agitados por @fede_intern que viene hace semanas en una campaña pública contra @crecimientoar. para cualquier que esté medianamente informado, federico ya tiene un historial bastante polémico en la industria y una reputación que habla por sí sola. como yo defendí el laburo enorme que crecimiento dejó en la argentina, ahora el me usa de chivo expiatorio para seguir instalando lo único que conoce: odio. \n\nlo que sí puedo hacer es ser transparente. por eso dejo un clip de algo que dije el martes a la mañana —antes incluso del chiste— donde hablo de cómo recibimos en argentina a todos los que vinieron a visitarnos, donde hablo justamente de cómo recibimos a @0xThiru en nuestro país y a todos los que vinieron, con orgullo y hospitalidad. eso soy yo, no la caricatura berreta que quieren armar porque no estoy dispuesto a vender mi opinión. \n\ngracias a quienes entienden el contexto y el momento. y de nuevo, disculpas por el mal chiste. no me representa. acá abajo va el video."
+      },
+      "public_metrics": {
+        "bookmark_count": 85,
+        "impression_count": 153714,
+        "like_count": 192,
+        "quote_count": 57,
+        "reply_count": 11,
+        "retweet_count": 7
+      },
+      "text": "hago este tuit para pedir disculpas por el chiste que hice antes. fue un chiste malo, sin gracia hecho al pasar, y lamento sinceramente si alguien se sintió ofendido. nada de lo que dije refleja quién soy ni cómo pienso. \n\nlo que está pasando ahora es que algunos están https://t.co/piDnxhJ9ov"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1994160933447348230",
+      "created_at": "2025-11-27T21:46:30.000Z",
+      "edit_history_tweet_ids": [
+        "1994160933447348230"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/IcCOGFFtSc",
+            "end": 298,
+            "expanded_url": "https://x.com/santisiri/status/1994160933447348230/video/1",
+            "media_key": "13_1994160872277643264",
+            "start": 275,
+            "url": "https://t.co/IcCOGFFtSc"
+          }
+        ]
+      },
+      "id": "1994160933447348230",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 319,
+              "id": "1634677972979310594",
+              "start": 307,
+              "username": "fede_intern"
+            },
+            {
+              "end": 382,
+              "id": "1785388314981212160",
+              "start": 368,
+              "username": "crecimientoar"
+            },
+            {
+              "end": 930,
+              "id": "1536344987276759042",
+              "start": 922,
+              "username": "0xThiru"
+            }
+          ]
+        },
+        "text": "i’m posting this to apologize for the joke i made earlier. it was a bad, off-hand joke with no grace, and i sincerely regret if anyone felt offended. nothing i said reflects who i am or how i think.\n\nwhat’s happening now is that some people are taking a malicious reading to attack and smear, stirred up by @fede_intern, who has been running a public campaign against @crecimientoar for weeks. for anyone even mildly informed, federico already has a fairly controversial track record in the industry and a reputation that speaks for itself. because i stood up for the massive work crecimiento left in argentina, he’s now using me as a scapegoat to keep pushing the only thing he knows: hate.\n\nwhat i can do is be transparent. so i’m sharing a clip from something i said on tuesday morning —even before the joke— where i talk about how we argentines welcomed everyone who came to visit us, and specifically how we received @0xThiru in our country, with pride and hospitality. that’s who i am, not the cheap caricature they’re trying to build just because i refuse to sell my opinion.\n\nthanks to everyone who understands the real context and the moment we’re in. and again, apologies for the bad joke —it doesn’t represent me. the video is below."
+      },
+      "public_metrics": {
+        "bookmark_count": 188,
+        "impression_count": 143876,
+        "like_count": 230,
+        "quote_count": 23,
+        "reply_count": 18,
+        "retweet_count": 8
+      },
+      "text": "i’m posting this to apologize for the joke i made earlier. it was a bad, off-hand joke with no grace, and i sincerely regret if anyone felt offended. nothing i said reflects who i am or how i think.\n\nwhat’s happening now is that some people are taking a malicious reading to https://t.co/IcCOGFFtSc"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1994387668906770583",
+      "created_at": "2025-11-28T13:00:17.000Z",
+      "edit_history_tweet_ids": [
+        "1994390892489437485"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1927486273784033280",
+            "start": 0,
+            "username": "BjornLiberal"
+          }
+        ]
+      },
+      "id": "1994390892489437485",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 749,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1994389870786359495",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@BjornLiberal no, soy el que le pone un freno a un psicopata."
+    },
+    {
+      "author_id": "1634677972979310594",
+      "conversation_id": "1994548132907291103",
+      "created_at": "2025-11-28T23:25:06.000Z",
+      "edit_history_tweet_ids": [
+        "1994547801192124654",
+        "1994548132907291103"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/sUBpgiQDJb",
+            "end": 302,
+            "expanded_url": "https://x.com/fede_intern/status/1994548132907291103/photo/1",
+            "media_key": "3_1994544600808050688",
+            "start": 279,
+            "url": "https://t.co/sUBpgiQDJb"
+          },
+          {
+            "display_url": "pic.x.com/sUBpgiQDJb",
+            "end": 302,
+            "expanded_url": "https://x.com/fede_intern/status/1994548132907291103/photo/2",
+            "media_key": "3_1994544697679790080",
+            "start": 279,
+            "url": "https://t.co/sUBpgiQDJb"
+          },
+          {
+            "display_url": "pic.x.com/sUBpgiQDJb",
+            "end": 302,
+            "expanded_url": "https://x.com/fede_intern/status/1994548132907291103/photo/3",
+            "media_key": "3_1994545048441032704",
+            "start": 279,
+            "url": "https://t.co/sUBpgiQDJb"
+          }
+        ]
+      },
+      "id": "1994548132907291103",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 533,
+              "id": "9321342",
+              "start": 523,
+              "username": "santisiri"
+            }
+          ]
+        },
+        "text": "Siri spent the whole day calling me a psychopath. I was in meetings building companies, just saw the tweets. He’s never met me, never worked with me, never seen what we build.\n\nLet’s assume he’s right. Then explain how we operate in dozens of countries, with dozens of companies and hundreds of partners who trust us with real products and real money. People who build at scale don’t survive by being unstable. The market would filters us very fast.\n\nInsults aren’t a metric. Execution is.\n\nThe reaction you get here on X, @santisiri, is the full spectrum of Argentina rejecting the same thing: mediocrity dressed as expertise. Thousands and thousands of likes and hundreds of thousands of views in a day. This has nothing to do with crecimiento or with anything else you imagine, it's just that people are tired of the amount of bullshit you speak.\n\nThe X algorithm surface what people reward. In this case, they reward laughing at you. Pathetic. See you next week in the debate."
+      },
+      "public_metrics": {
+        "bookmark_count": 12,
+        "impression_count": 11233,
+        "like_count": 154,
+        "quote_count": 1,
+        "reply_count": 27,
+        "retweet_count": 0
+      },
+      "text": "Siri spent the whole day calling me a psychopath. I was in meetings building companies, just saw the tweets. He’s never met me, never worked with me, never seen what we build.\n\nLet’s assume he’s right. Then explain how we operate in dozens of countries, with dozens of companies https://t.co/sUBpgiQDJb"
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1994550718422720915",
+      "created_at": "2025-11-29T13:17:04.000Z",
+      "edit_history_tweet_ids": [
+        "1994757505411674227"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1177003849502142476",
+            "start": 0,
+            "username": "minervafelicia"
+          }
+        ]
+      },
+      "id": "1994757505411674227",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 367,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1994641312050819343",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@minervafelicia lo tengo clarísimo. solo le daría un debate público frente a un juez."
+    },
+    {
+      "author_id": "9321342",
+      "conversation_id": "1994787421506896016",
+      "created_at": "2025-11-29T19:24:42.000Z",
+      "edit_history_tweet_ids": [
+        "1994850020336750961"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "131263214",
+            "start": 0,
+            "username": "maurozuccolo"
+          }
+        ]
+      },
+      "id": "1994850020336750961",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 222,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1994849706443510112",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@maurozuccolo que te hagas eco de las estupideces que dice el psicopata da lástima."
+    },
+    {
+      "author_id": "1634677972979310594",
+      "conversation_id": "2093712929992405451",
+      "created_at": "2026-08-29T14:50:36.000Z",
+      "edit_history_tweet_ids": [
+        "2093712929992405451"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/MEYoroByXp",
+            "end": 301,
+            "expanded_url": "https://x.com/fede_intern/status/2093712929992405451/photo/1",
+            "media_key": "3_2093711995027574784",
+            "start": 278,
+            "url": "https://t.co/MEYoroByXp"
+          }
+        ]
+      },
+      "id": "2093712929992405451",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2187,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "text": "Juan Marino de la TPR y Santi Siri juntos en el congreso es como los Avengers, pero en una dimensión paralela llamada \"thielpalooza\" donde todos los superhéroes están completamente locos.\n\nArgentina es una novela de Kafka escrita por Edgar Allan Poe durante un brote psicótico. https://t.co/MEYoroByXp"
+    },
+    {
+      "author_id": "1634677972979310594",
+      "conversation_id": "2126008925120000120",
+      "created_at": "2026-11-26T17:43:21.000Z",
+      "edit_history_tweet_ids": [
+        "2126008925120000120"
+      ],
+      "id": "2126008925120000120",
+      "note_tweet": {
+        "text": "estoy pensando en armar una comunidad argentina de emprendedores deep tech para mostrar lo que estamos construyendo y darnos una mano. esta plagado de vende humos el ecosistema tech argentino. lleno de gente que crea comunidades sin haber hecho una empresa o algo util, puro twitter y reuniones falopa\n\nla comunidad funcionaria bajo mi bajo mi dictadura benevolente, con el tiempo le daria mas peso a otros pero me aseguraria que no haya nada santi siri style o crecimiento. al primer indicio de humo, fuera cual motosierrra de milei\n\nsi estás construyendo algo, escribime a hello@lambdaclass. \n\n¿armo un grupo WhatsApp?\n\n¿dónde prefieren organizarse? baneado discord"
+      },
+      "public_metrics": {
+        "bookmark_count": 129,
+        "impression_count": 19000,
+        "like_count": 414,
+        "quote_count": 4,
+        "reply_count": 49,
+        "retweet_count": 8
+      },
+      "text": "estoy pensando en armar una comunidad argentina de emprendedores deep tech para mostrar lo que estamos construyendo y darnos una mano. esta plagado de vende humos el ecosistema tech argentino. lleno de gente que crea comunidades sin haber hecho una empresa o algo util, puro"
+    },
+    {
+      "author_id": "1634677972979310594",
+      "conversation_id": "2126008925120000120",
+      "created_at": "2026-11-26T19:52:11.000Z",
+      "edit_history_tweet_ids": [
+        "2126041346494366061"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1794389425549352960",
+            "start": 0,
+            "username": "PelucaVirga"
+          }
+        ]
+      },
+      "id": "2126041346494366061",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 940,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126034034518290747",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga amo ser un hijo de puta que cree que todo se compra. 100% me muero de ganas de ser como santi siri.\n\nseguí así anon, vas bien, me re sacaste la ficha"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "9321342",
+        "name": "santi",
+        "username": "santisiri"
+      },
+      {
+        "id": "1634677972979310594",
+        "name": "Fede’s intern",
+        "username": "fede_intern"
+      }
+    ]
+  },
+  "meta": {
+    "result_count": 27
+  }
+}

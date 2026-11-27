@@ -1,0 +1,82 @@
+{
+  "data": [
+    {
+      "created_at": "2024-05-25T15:26:07.000Z",
+      "description": "Todos a la final.",
+      "id": "1794389425549352960",
+      "location": "Berazategui, Argentina",
+      "name": "Mierdahumana",
+      "protected": false,
+      "public_metrics": {
+        "followers_count": 31,
+        "following_count": 3,
+        "like_count": 37,
+        "listed_count": 0,
+        "media_count": 1,
+        "tweet_count": 21
+      },
+      "username": "PelucaVirga",
+      "verified": false
+    },
+    {
+      "created_at": "2007-10-09T03:11:41.000Z",
+      "description": "divulgador. socio @PlimPlimOficial. alumni @ycombinator. 📚 hacktivismo (2014) tecnosapiens (2025).🎙️radio @UrbanaPlayFM. con @santisairi hice @elprimerfeca ☕️",
+      "entities": {
+        "description": {
+          "mentions": [
+            {
+              "end": 34,
+              "start": 18,
+              "username": "PlimPlimOficial"
+            },
+            {
+              "end": 55,
+              "start": 43,
+              "username": "ycombinator"
+            },
+            {
+              "end": 119,
+              "start": 106,
+              "username": "UrbanaPlayFM"
+            },
+            {
+              "end": 136,
+              "start": 125,
+              "username": "santisairi"
+            },
+            {
+              "end": 155,
+              "start": 142,
+              "username": "elprimerfeca"
+            }
+          ]
+        },
+        "url": {
+          "urls": [
+            {
+              "display_url": "democracy.earth",
+              "end": 23,
+              "expanded_url": "https://democracy.earth",
+              "start": 0,
+              "url": "https://t.co/7XEZWs2Yqr"
+            }
+          ]
+        }
+      },
+      "id": "9321342",
+      "location": "🇦🇷 ",
+      "name": "santi",
+      "protected": false,
+      "public_metrics": {
+        "followers_count": 148709,
+        "following_count": 8285,
+        "like_count": 168358,
+        "listed_count": 1970,
+        "media_count": 8755,
+        "tweet_count": 162193
+      },
+      "username": "santisiri",
+      "verified": false
+    }
+  ]
+}

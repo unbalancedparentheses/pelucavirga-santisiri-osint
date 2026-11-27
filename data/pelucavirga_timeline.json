@@ -1,0 +1,1786 @@
+{
+  "tweets": [
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2126008925120000120",
+      "created_at": "2026-11-26T20:10:25.000Z",
+      "edit_history_tweet_ids": [
+        "2126045934802829803"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1634677972979310594",
+            "start": 0,
+            "username": "fede_intern"
+          }
+        ]
+      },
+      "id": "2126045934802829803",
+      "in_reply_to_user_id": "1634677972979310594",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 365,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126045587724210413",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@fede_intern Vos solo sabes comprar a la gente."
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2126008925120000120",
+      "created_at": "2026-11-26T20:02:28.000Z",
+      "edit_history_tweet_ids": [
+        "2126043935277498399"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1634677972979310594",
+            "start": 0,
+            "username": "fede_intern"
+          }
+        ]
+      },
+      "id": "2126043935277498399",
+      "in_reply_to_user_id": "1634677972979310594",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 455,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126041346494366061",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@fede_intern Sos más fácil que la tabla del dos Fede. Lo lamento por los boludos que caen en tu larpeo de geniecito pero de ser sorete no se vuelve."
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2126008925120000120",
+      "created_at": "2026-11-26T19:23:08.000Z",
+      "edit_history_tweet_ids": [
+        "2126034034518290747"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1634677972979310594",
+            "start": 0,
+            "username": "fede_intern"
+          }
+        ]
+      },
+      "id": "2126034034518290747",
+      "in_reply_to_user_id": "1634677972979310594",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1097,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126008925120000120",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@fede_intern Fede el problema con vos es que sos un reverendo hijo de puta. Lo único que querés es ser como los que criticas y no te sale porque en el fondo sabes que  sos espiritualmente un nabo. \n\nLo sabemos todos los que te padecimos. Trabajar con vos es una desgracia. No todo se compra."
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T23:46:41.000Z",
+      "edit_history_tweet_ids": [
+        "2125013194788024773"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1176291949709549570",
+            "start": 0,
+            "username": "LeandroGonh"
+          },
+          {
+            "end": 29,
+            "id": "253311947",
+            "start": 13,
+            "username": "tendenciaytuits"
+          }
+        ]
+      },
+      "id": "2125013194788024773",
+      "in_reply_to_user_id": "1176291949709549570",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 155,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124871196957082056",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@LeandroGonh @tendenciaytuits Los libertarios son todos mogolicos como vos."
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T13:51:18.000Z",
+      "edit_history_tweet_ids": [
+        "2124863362807091211"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "253311947",
+            "start": 0,
+            "username": "tendenciaytuits"
+          }
+        ]
+      },
+      "id": "2124863362807091211",
+      "in_reply_to_user_id": "253311947",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 10,
+        "impression_count": 44300,
+        "like_count": 2119,
+        "quote_count": 1,
+        "reply_count": 10,
+        "retweet_count": 15
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124858759008657742",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@tendenciaytuits Al final es todo una pelea entre putos malos."
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2124607866892128729",
+      "created_at": "2026-11-22T22:20:05.000Z",
+      "edit_history_tweet_ids": [
+        "2124629016825204963"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "1516223597123039232",
+            "start": 0,
+            "username": "slcaputo"
+          }
+        ]
+      },
+      "id": "2124629016825204963",
+      "in_reply_to_user_id": "1516223597123039232",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1255,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124607866892128729",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@slcaputo Santiago, se te nota la soberbia del nene sin calle que descubrió poder prestado. Te hacés el Maquiavelo, rodeado de pendejos que confunden crueldad con inteligencia pero sos un matón de escritorio jugando al villanito. Cuando te llegue el día después sos el primero al paredón."
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2122732861337817139",
+      "created_at": "2026-11-17T20:46:42.000Z",
+      "edit_history_tweet_ids": [
+        "2122793574194409784"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "1605949203812843520",
+            "start": 0,
+            "username": "NoEsPersonalBro"
+          }
+        ]
+      },
+      "id": "2122793574194409784",
+      "in_reply_to_user_id": "1605949203812843520",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 952,
+        "like_count": 12,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2122732861337817139",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@NoEsPersonalBro Que paja son los pendejitos boludos que creen que se las saben todas como vos en esta red social. Mil veces más pelotudos que un boomer."
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2121341154654605423",
+      "created_at": "2026-11-14T14:08:25.000Z",
+      "edit_history_tweet_ids": [
+        "2121606178937717029"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1132343720",
+            "start": 0,
+            "username": "lemoncheli"
+          },
+          {
+            "end": 24,
+            "id": "1634677972979310594",
+            "start": 12,
+            "username": "fede_intern"
+          },
+          {
+            "end": 35,
+            "id": "150383840",
+            "start": 25,
+            "username": "UBAonline"
+          },
+          {
+            "end": 113,
+            "id": "7918722",
+            "start": 101,
+            "username": "danielhadad"
+          }
+        ]
+      },
+      "id": "2121606178937717029",
+      "in_reply_to_user_id": "1132343720",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 146,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2121341154654605423",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@lemoncheli @fede_intern @UBAonline ¿Carrone el psicopata que explota gente por dos mangos? Que hace @danielhadad en esa foto!?"
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2120537803318493485",
+      "created_at": "2026-11-11T16:04:53.000Z",
+      "edit_history_tweet_ids": [
+        "2120548327129538705"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1492549732861939717",
+            "start": 0,
+            "username": "NegroCensurado"
+          }
+        ]
+      },
+      "id": "2120548327129538705",
+      "in_reply_to_user_id": "1492549732861939717",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 62,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2120537803318493485",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@NegroCensurado Nunca vi un negro que niega tanto de su condición como vos."
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2117322662347493514",
+      "created_at": "2026-11-03T09:13:29.000Z",
+      "edit_history_tweet_ids": [
+        "2117545689328783467"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "849441133499486210",
+            "start": 0,
+            "username": "Miss_Peruu"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/wtbj2bdwih",
+            "end": 205,
+            "expanded_url": "https://x.com/PelucaVirga/status/2117545689328783467/photo/1",
+            "media_key": "3_2117545682097590273",
+            "start": 182,
+            "url": "https://t.co/wtbj2bdwih"
+          }
+        ]
+      },
+      "id": "2117545689328783467",
+      "in_reply_to_user_id": "849441133499486210",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 332,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2117322662347493514",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Miss_Peruu 👆 Esta miserable que se muere de ganas de ser famosa se dedica con el marido a brindar asesoría financiera para que la gente NO PAGUE sus deudas. \n\nCARADURA DELINCUENTE. https://t.co/wtbj2bdwih"
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2115788270386999622",
+      "created_at": "2026-10-29T15:58:36.000Z",
+      "edit_history_tweet_ids": [
+        "2115835701728350379"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "821018759104253954",
+            "start": 0,
+            "username": "Tomidiazcueto"
+          }
+        ]
+      },
+      "id": "2115835701728350379",
+      "in_reply_to_user_id": "821018759104253954",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 26,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2115788270386999622",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Tomidiazcueto Con una justicia corrupta, jeton cara de verga."
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-24T00:15:02.000Z",
+      "edit_history_tweet_ids": [
+        "2113786305272492500"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1598110731039383552",
+            "start": 0,
+            "username": "PablitoR14"
+          },
+          {
+            "end": 19,
+            "id": "138635345",
+            "start": 12,
+            "username": "mgonto"
+          },
+          {
+            "end": 32,
+            "id": "100549257",
+            "start": 20,
+            "username": "maxifirtman"
+          }
+        ]
+      },
+      "id": "2113786305272492500",
+      "in_reply_to_user_id": "1598110731039383552",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1066,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113690799044956176",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PablitoR14 @mgonto @maxifirtman FLACO Mira si no voy a conocer O’reilly con sus bichos de mierda en las tapas. Mastering Bitcoin el único libro decente. El resto todo falopa a las apuradas y oportunistas."
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T17:39:58.000Z",
+      "edit_history_tweet_ids": [
+        "2113686883951616358"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1598110731039383552",
+            "start": 0,
+            "username": "PablitoR14"
+          },
+          {
+            "end": 19,
+            "id": "138635345",
+            "start": 12,
+            "username": "mgonto"
+          },
+          {
+            "end": 32,
+            "id": "100549257",
+            "start": 20,
+            "username": "maxifirtman"
+          }
+        ]
+      },
+      "id": "2113686883951616358",
+      "in_reply_to_user_id": "1598110731039383552",
+      "lang": "pt",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1352,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113685907165307008",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PablitoR14 @mgonto @maxifirtman Publicar libros NO ES difícil!"
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T16:55:05.000Z",
+      "edit_history_tweet_ids": [
+        "2113675588758036878"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1598110731039383552",
+            "start": 0,
+            "username": "PablitoR14"
+          },
+          {
+            "end": 19,
+            "id": "138635345",
+            "start": 12,
+            "username": "mgonto"
+          },
+          {
+            "end": 32,
+            "id": "100549257",
+            "start": 20,
+            "username": "maxifirtman"
+          }
+        ]
+      },
+      "id": "2113675588758036878",
+      "in_reply_to_user_id": "1598110731039383552",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 15623,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113644666042421384",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PablitoR14 @mgonto @maxifirtman Por dios respeten los rangos hermano. Firtman es un wannabe vendecursos desde la época de la PC Users. Gonto y sus amigos hicieron UNICORNIOS."
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T13:08:48.000Z",
+      "edit_history_tweet_ids": [
+        "2113618644207059426"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "138635345",
+            "start": 0,
+            "username": "mgonto"
+          },
+          {
+            "end": 20,
+            "id": "100549257",
+            "start": 8,
+            "username": "maxifirtman"
+          }
+        ]
+      },
+      "id": "2113618644207059426",
+      "in_reply_to_user_id": "138635345",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 816,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113599636992651756",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@mgonto @maxifirtman Firtman habla de proyección cuando otro le dice su palabra favorita: NABO. Acá tenes tu emoji que te represente íntegramente Firtman: 🫜"
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2113452071013773732",
+      "created_at": "2026-10-23T12:34:18.000Z",
+      "edit_history_tweet_ids": [
+        "2113609959904800796"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "22950647",
+            "start": 0,
+            "username": "eudtoxic"
+          }
+        ]
+      },
+      "id": "2113609959904800796",
+      "in_reply_to_user_id": "22950647",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 57,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113471705507352946",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@eudtoxic Juana tu reach es a base de mostrar tus culo deforme y flashear feminismo como base ética exculpatoria. No por tus logros profesionales. Sos la definición misma de ATTENTION WHORE."
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2113452071013773732",
+      "created_at": "2026-10-23T02:06:54.000Z",
+      "edit_history_tweet_ids": [
+        "2113452071013773732"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/eudtoxic/statu…",
+            "end": 142,
+            "expanded_url": "https://twitter.com/eudtoxic/status/2113376498237469146",
+            "start": 119,
+            "url": "https://t.co/C2biMDRyES"
+          }
+        ]
+      },
+      "id": "2113452071013773732",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 527,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113376498237469146",
+          "type": "quoted"
+        }
+      ],
+      "text": "Belo levantó 15 palos y está mogolica se da el lujo de decir “tienen menos reach que yo” \n\nCUIDADO CON ESTA NARCISISTA https://t.co/C2biMDRyES"
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2113325331763404988",
+      "created_at": "2026-10-23T01:57:46.000Z",
+      "edit_history_tweet_ids": [
+        "2113449773307187527"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "100549257",
+            "start": 0,
+            "username": "maxifirtman"
+          },
+          {
+            "end": 20,
+            "id": "138635345",
+            "start": 13,
+            "username": "mgonto"
+          },
+          {
+            "end": 32,
+            "id": "26553539",
+            "start": 21,
+            "username": "mbeaudroit"
+          }
+        ]
+      },
+      "id": "2113449773307187527",
+      "in_reply_to_user_id": "100549257",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 163,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113325331763404988",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@maxifirtman @mgonto @mbeaudroit POR DIOS Maximiliano, vos no podes llamar nabo a absolutamente nadie.. no solamente deberías mirarte en el espejo sino también deberías escucharte hablar. Abrazo grande."
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2111449987133649365",
+      "created_at": "2026-10-17T13:31:20.000Z",
+      "edit_history_tweet_ids": [
+        "2111449987133649365"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/Miss_Peruu/sta…",
+            "end": 304,
+            "expanded_url": "https://twitter.com/Miss_Peruu/status/2111214527186624706",
+            "start": 281,
+            "url": "https://t.co/VGzX0VdLb6"
+          }
+        ]
+      },
+      "id": "2111449987133649365",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 6529,
+        "like_count": 24,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2111214527186624706",
+          "type": "quoted"
+        }
+      ],
+      "text": "Sobre el tema Casciari hay que decir algo sobre esta pelotuda busca fama que denosta a todo el mundo sin hacerse cargo de nada. \n\nCasciari entregó TODAS las películas. Quizás no fue lo más inteligente de su parte decir en la radio que todos iban a ganar algo, pero si dio la cara. https://t.co/VGzX0VdLb6"
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2109356809496731981",
+      "created_at": "2026-10-12T11:57:47.000Z",
+      "edit_history_tweet_ids": [
+        "2109614504288084168"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "849441133499486210",
+            "start": 0,
+            "username": "Miss_Peruu"
+          }
+        ]
+      },
+      "id": "2109614504288084168",
+      "in_reply_to_user_id": "849441133499486210",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 216,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109356809496731981",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Miss_Peruu Mira que hay que ser muy malco para dedicarte a tirar mierda para farmear views… estás mostrando básicamente un descuento. \n\nPorque no hablas sobre el curro que tenes con el chanta de tu marido para hacer que la gente no pague sus deudas? Sos la más atorranta de todos."
+    },
+    {
+      "author_id": "1794389425549352960",
+      "conversation_id": "2101496491835552235",
+      "created_at": "2026-09-20T03:10:52.000Z",
+      "edit_history_tweet_ids": [
+        "2101509370802581505"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1518694174505193473",
+            "start": 0,
+            "username": "MauroStendel"
+          }
+        ]
+      },
+      "id": "2101509370802581505",
+      "in_reply_to_user_id": "1518694174505193473",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6242,
+        "like_count": 207,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2101496491835552235",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@MauroStendel La guita no resuelve lo feo y el ozempic no impresiona a nadie."
+    }
+  ],
+  "users": {
+    "1794389425549352960": {
+      "id": "1794389425549352960",
+      "name": "Mierdahumana",
+      "username": "PelucaVirga"
+    },
+    "1634677972979310594": {
+      "id": "1634677972979310594",
+      "name": "Fede’s intern",
+      "username": "fede_intern"
+    },
+    "1176291949709549570": {
+      "id": "1176291949709549570",
+      "name": "Lean",
+      "username": "LeandroGonh"
+    },
+    "253311947": {
+      "id": "253311947",
+      "name": "TendenciasX",
+      "username": "tendenciaytuits"
+    },
+    "1516223597123039232": {
+      "id": "1516223597123039232",
+      "name": "Santi C.",
+      "username": "slcaputo"
+    },
+    "1605949203812843520": {
+      "id": "1605949203812843520",
+      "name": "Snoopy Sudamericano",
+      "username": "NoEsPersonalBro"
+    },
+    "1132343720": {
+      "id": "1132343720",
+      "name": "chelo.eth 🍋",
+      "username": "lemoncheli"
+    },
+    "1492549732861939717": {
+      "id": "1492549732861939717",
+      "name": "Negro Almeida del 55,6%",
+      "username": "NegroCensurado"
+    },
+    "849441133499486210": {
+      "id": "849441133499486210",
+      "name": "NataRod",
+      "username": "Miss_Peruu"
+    },
+    "821018759104253954": {
+      "id": "821018759104253954",
+      "name": "Tomas Diaz Cueto",
+      "username": "Tomidiazcueto"
+    },
+    "1598110731039383552": {
+      "id": "1598110731039383552",
+      "name": "Pablit0",
+      "username": "PablitoR14"
+    },
+    "138635345": {
+      "id": "138635345",
+      "name": "Gonto 🤓",
+      "username": "mgonto"
+    },
+    "22950647": {
+      "id": "22950647",
+      "name": "Nita • Juana Cervio | tech & future of work",
+      "username": "eudtoxic"
+    },
+    "100549257": {
+      "id": "100549257",
+      "name": "Maximiliano Firtman",
+      "username": "maxifirtman"
+    },
+    "1518694174505193473": {
+      "id": "1518694174505193473",
+      "name": "Mauro Stendel",
+      "username": "MauroStendel"
+    }
+  },
+  "ref_tweets": {
+    "2126045587724210413": {
+      "author_id": "1634677972979310594",
+      "conversation_id": "2126008925120000120",
+      "created_at": "2026-11-26T20:09:02.000Z",
+      "edit_history_tweet_ids": [
+        "2126045587724210413"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1794389425549352960",
+            "start": 0,
+            "username": "PelucaVirga"
+          }
+        ]
+      },
+      "id": "2126045587724210413",
+      "in_reply_to_user_id": "1794389425549352960",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 454,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126043935277498399",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga te estoy diciendo que tenes razón, soy un hijo de puta. gracias mierdahumana por tu aporte anonimo, gran nickname\n\npor lo visto bastante gente cae en el larpeo y consume mis productos y servicios. los tengo hipnotizados."
+    },
+    "2126041346494366061": {
+      "author_id": "1634677972979310594",
+      "conversation_id": "2126008925120000120",
+      "created_at": "2026-11-26T19:52:11.000Z",
+      "edit_history_tweet_ids": [
+        "2126041346494366061"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1794389425549352960",
+            "start": 0,
+            "username": "PelucaVirga"
+          }
+        ]
+      },
+      "id": "2126041346494366061",
+      "in_reply_to_user_id": "1794389425549352960",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 935,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126034034518290747",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga amo ser un hijo de puta que cree que todo se compra. 100% me muero de ganas de ser como santi siri.\n\nseguí así anon, vas bien, me re sacaste la ficha"
+    },
+    "2126008925120000120": {
+      "author_id": "1634677972979310594",
+      "conversation_id": "2126008925120000120",
+      "created_at": "2026-11-26T17:43:21.000Z",
+      "edit_history_tweet_ids": [
+        "2126008925120000120"
+      ],
+      "id": "2126008925120000120",
+      "lang": "es",
+      "note_tweet": {
+        "text": "estoy pensando en armar una comunidad argentina de emprendedores deep tech para mostrar lo que estamos construyendo y darnos una mano. esta plagado de vende humos el ecosistema tech argentino. lleno de gente que crea comunidades sin haber hecho una empresa o algo util, puro twitter y reuniones falopa\n\nla comunidad funcionaria bajo mi bajo mi dictadura benevolente, con el tiempo le daria mas peso a otros pero me aseguraria que no haya nada santi siri style o crecimiento. al primer indicio de humo, fuera cual motosierrra de milei\n\nsi estás construyendo algo, escribime a hello@lambdaclass. \n\n¿armo un grupo WhatsApp?\n\n¿dónde prefieren organizarse? baneado discord"
+      },
+      "public_metrics": {
+        "bookmark_count": 129,
+        "impression_count": 18936,
+        "like_count": 414,
+        "quote_count": 4,
+        "reply_count": 49,
+        "retweet_count": 8
+      },
+      "text": "estoy pensando en armar una comunidad argentina de emprendedores deep tech para mostrar lo que estamos construyendo y darnos una mano. esta plagado de vende humos el ecosistema tech argentino. lleno de gente que crea comunidades sin haber hecho una empresa o algo util, puro"
+    },
+    "2124871196957082056": {
+      "author_id": "1176291949709549570",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T14:22:26.000Z",
+      "edit_history_tweet_ids": [
+        "2124871196957082056"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1794389425549352960",
+            "start": 0,
+            "username": "PelucaVirga"
+          },
+          {
+            "end": 29,
+            "id": "253311947",
+            "start": 13,
+            "username": "tendenciaytuits"
+          }
+        ]
+      },
+      "id": "2124871196957082056",
+      "in_reply_to_user_id": "1794389425549352960",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2149,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124863362807091211",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @tendenciaytuits Pelotudo libertario tenías que ser. No tiene solución ustedes, se entienden porque tampoco laburaron en su vida."
+    },
+    "2124858759008657742": {
+      "author_id": "253311947",
+      "conversation_id": "2124858759008657742",
+      "created_at": "2026-11-23T13:33:00.000Z",
+      "edit_history_tweet_ids": [
+        "2124858759008657742"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/pVDGdmU7si",
+            "end": 185,
+            "expanded_url": "https://x.com/joselyn_______/status/2124841733242368268/video/1",
+            "media_key": "13_2124841624303730688",
+            "start": 162,
+            "url": "https://t.co/pVDGdmU7si"
+          }
+        ]
+      },
+      "id": "2124858759008657742",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 562,
+        "impression_count": 552113,
+        "like_count": 2822,
+        "quote_count": 117,
+        "reply_count": 339,
+        "retweet_count": 185
+      },
+      "text": "\"Crostita\"\n\nPorque Joaquín, el muchacho entrevistado por Robertito Funes, dio su versión de los hechos y disparó contra todos. Incluso los dueños de La Crostita. https://t.co/pVDGdmU7si"
+    },
+    "2124607866892128729": {
+      "author_id": "1516223597123039232",
+      "conversation_id": "2124607866892128729",
+      "created_at": "2026-11-22T20:56:03.000Z",
+      "edit_history_tweet_ids": [
+        "2124607866892128729"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/martinyeza/sta…",
+            "end": 63,
+            "expanded_url": "https://twitter.com/martinyeza/status/2124603702334087576",
+            "start": 40,
+            "url": "https://t.co/t0TvhXR6C1"
+          }
+        ]
+      },
+      "id": "2124607866892128729",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 124,
+        "impression_count": 103697,
+        "like_count": 3068,
+        "quote_count": 8,
+        "reply_count": 173,
+        "retweet_count": 221
+      },
+      "referenced_tweets": [
+        {
+          "id": "2124603702334087576",
+          "type": "quoted"
+        }
+      ],
+      "text": "Me tienta ir a que me abucheen en vivo. https://t.co/t0TvhXR6C1"
+    },
+    "2122732861337817139": {
+      "author_id": "1605949203812843520",
+      "conversation_id": "2122732861337817139",
+      "created_at": "2026-11-17T16:45:27.000Z",
+      "edit_history_tweet_ids": [
+        "2122732861337817139"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/Vorterix/statu…",
+            "end": 303,
+            "expanded_url": "https://twitter.com/Vorterix/status/2122664801440509982",
+            "start": 280,
+            "url": "https://t.co/Fn17HaASO5"
+          }
+        ]
+      },
+      "id": "2122732861337817139",
+      "lang": "es",
+      "note_tweet": {
+        "text": "Este tipo ( Pergolini ) es alto boomer amigo, se quiere hacer el tecnológico, el techboy y parece el tío abuelo que se sorprende porque que podés retransmitir lo que ves en el Youtube del celu al SmartTV.. RIP GTA VI? pero si esa poronga que hicieron no tiene ni los gráficos del Age Of Empires 2(juego que salió en 1999), de qué hablan?\n\nSiempre igual de pelotudo este tipo... Ahí sí se equivocó Guillote Moreno con este, porque en su momento le pidió que haga algo parecido a la PS2 y no puede hacer un juego en Flash."
+      },
+      "public_metrics": {
+        "bookmark_count": 173,
+        "impression_count": 91181,
+        "like_count": 832,
+        "quote_count": 3,
+        "reply_count": 71,
+        "retweet_count": 31
+      },
+      "referenced_tweets": [
+        {
+          "id": "2122664801440509982",
+          "type": "quoted"
+        }
+      ],
+      "text": "Este tipo ( Pergolini ) es alto boomer amigo, se quiere hacer el tecnológico, el techboy y parece el tío abuelo que se sorprende porque que podés retransmitir lo que ves en el Youtube del celu al SmartTV.. RIP GTA VI? pero si esa poronga que hicieron no tiene ni los gráficos del https://t.co/Fn17HaASO5"
+    },
+    "2121341154654605423": {
+      "author_id": "1132343720",
+      "conversation_id": "2121341154654605423",
+      "created_at": "2026-11-13T20:35:18.000Z",
+      "edit_history_tweet_ids": [
+        "2121341154654605423"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 208,
+            "id": "1634677972979310594",
+            "start": 196,
+            "username": "fede_intern"
+          },
+          {
+            "end": 240,
+            "id": "150383840",
+            "start": 230,
+            "username": "UBAonline"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/Kq97Tq8KQT",
+            "end": 295,
+            "expanded_url": "https://x.com/lemoncheli/status/2121341154654605423/photo/1",
+            "media_key": "3_2121339197768318976",
+            "start": 272,
+            "url": "https://t.co/Kq97Tq8KQT"
+          }
+        ]
+      },
+      "id": "2121341154654605423",
+      "lang": "es",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 208,
+              "id": "1634677972979310594",
+              "start": 196,
+              "username": "fede_intern"
+            },
+            {
+              "end": 240,
+              "id": "150383840",
+              "start": 230,
+              "username": "UBAonline"
+            }
+          ]
+        },
+        "text": "Hasta hace poco, si alguien me preguntaba qué estudiar, o si directamente valía la pena estudiar algo, no tenía respuesta. Ahora sí: Licenciatura en Sistemas Complejos.\nNueva carrera que lanzaron @fede_intern  y equipo en la UBA (@UBAonline) . Viendo el plan de carrera y conociendo al equipo es la MEJOR preparación para el mundo que viene.\n\nCombina inteligencia artificial, programación, matemática, física, economía, política y ciencias sociales. Empieza a dictarse en marzo de 2027, dura 4 años y es presencial. Ya se pueden inscribir. 👇"
+      },
+      "public_metrics": {
+        "bookmark_count": 263,
+        "impression_count": 51570,
+        "like_count": 554,
+        "quote_count": 19,
+        "reply_count": 35,
+        "retweet_count": 48
+      },
+      "text": "Hasta hace poco, si alguien me preguntaba qué estudiar, o si directamente valía la pena estudiar algo, no tenía respuesta. Ahora sí: Licenciatura en Sistemas Complejos.\nNueva carrera que lanzaron @fede_intern  y equipo en la UBA (@UBAonline) . Viendo el plan de carrera y https://t.co/Kq97Tq8KQT"
+    },
+    "2120537803318493485": {
+      "author_id": "1492549732861939717",
+      "conversation_id": "2120537803318493485",
+      "created_at": "2026-11-11T15:23:04.000Z",
+      "edit_history_tweet_ids": [
+        "2120537803318493485"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/tendenciaytuit…",
+            "end": 124,
+            "expanded_url": "https://twitter.com/tendenciaytuits/status/2120317433282216179",
+            "start": 101,
+            "url": "https://t.co/1wEvpcTIFC"
+          }
+        ]
+      },
+      "id": "2120537803318493485",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 13,
+        "impression_count": 4799,
+        "like_count": 463,
+        "quote_count": 0,
+        "reply_count": 19,
+        "retweet_count": 33
+      },
+      "referenced_tweets": [
+        {
+          "id": "2120317433282216179",
+          "type": "quoted"
+        }
+      ],
+      "text": "Teniendo tan buenas artistas las minas prefieren seguir el modelo de la Joaqui y los pibes a L-Gante https://t.co/1wEvpcTIFC"
+    },
+    "2117322662347493514": {
+      "author_id": "849441133499486210",
+      "conversation_id": "2117322662347493514",
+      "created_at": "2026-11-02T18:27:15.000Z",
+      "edit_history_tweet_ids": [
+        "2117322662347493514"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/IYDSaKHqJH",
+            "end": 243,
+            "expanded_url": "https://x.com/Miss_Peruu/status/2117322662347493514/video/1",
+            "media_key": "3_2117322631082811392",
+            "start": 220,
+            "url": "https://t.co/IYDSaKHqJH"
+          },
+          {
+            "display_url": "pic.x.com/IYDSaKHqJH",
+            "end": 243,
+            "expanded_url": "https://x.com/Miss_Peruu/status/2117322662347493514/video/2",
+            "media_key": "13_2117322631091232768",
+            "start": 220,
+            "url": "https://t.co/IYDSaKHqJH"
+          },
+          {
+            "display_url": "pic.x.com/IYDSaKHqJH",
+            "end": 243,
+            "expanded_url": "https://x.com/Miss_Peruu/status/2117322662347493514/photo/3",
+            "media_key": "3_2117322631070269440",
+            "start": 220,
+            "url": "https://t.co/IYDSaKHqJH"
+          }
+        ]
+      },
+      "id": "2117322662347493514",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 221,
+        "impression_count": 326262,
+        "like_count": 4414,
+        "quote_count": 27,
+        "reply_count": 188,
+        "retweet_count": 599
+      },
+      "text": "Tanto mienten los medios y Maratea.\nSantiago, acá te dejo el expediente civil y te invito públicamente a presentarte a hacer lo que prometiste en el programa pedorro de LAM.\nSpoiler: no puede rendir cuentas.\nBesotes 💖💅🏻 https://t.co/IYDSaKHqJH"
+    },
+    "2115788270386999622": {
+      "author_id": "821018759104253954",
+      "conversation_id": "2115788270386999622",
+      "created_at": "2026-10-29T12:50:07.000Z",
+      "edit_history_tweet_ids": [
+        "2115788270386999622"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/infobae/status…",
+            "end": 199,
+            "expanded_url": "https://twitter.com/infobae/status/2115768495778484648",
+            "start": 176,
+            "url": "https://t.co/vORByLbZNs"
+          }
+        ]
+      },
+      "id": "2115788270386999622",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 25,
+        "impression_count": 18817,
+        "like_count": 2818,
+        "quote_count": 7,
+        "reply_count": 184,
+        "retweet_count": 587
+      },
+      "referenced_tweets": [
+        {
+          "id": "2115768495778484648",
+          "type": "quoted"
+        }
+      ],
+      "text": "- Primero la causa Libra.\n- Ahora la causa Andis.\n\n¿Cómo puede ser? si Pagano, Ferraro, Paulon y tantos otros se la pasaron operando con este tema ¿cómo es posible ese suceso? https://t.co/vORByLbZNs"
+    },
+    "2113690799044956176": {
+      "author_id": "1598110731039383552",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T17:55:31.000Z",
+      "edit_history_tweet_ids": [
+        "2113690799044956176"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "138635345",
+            "start": 0,
+            "username": "mgonto"
+          },
+          {
+            "end": 20,
+            "id": "1794389425549352960",
+            "start": 8,
+            "username": "PelucaVirga"
+          },
+          {
+            "end": 33,
+            "id": "100549257",
+            "start": 21,
+            "username": "maxifirtman"
+          }
+        ]
+      },
+      "id": "2113690799044956176",
+      "in_reply_to_user_id": "138635345",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1235,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113689306501886210",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@mgonto @PelucaVirga @maxifirtman Manning es muy buena también"
+    },
+    "2113685907165307008": {
+      "author_id": "1598110731039383552",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T17:36:05.000Z",
+      "edit_history_tweet_ids": [
+        "2113685907165307008"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1794389425549352960",
+            "start": 0,
+            "username": "PelucaVirga"
+          },
+          {
+            "end": 20,
+            "id": "138635345",
+            "start": 13,
+            "username": "mgonto"
+          },
+          {
+            "end": 33,
+            "id": "100549257",
+            "start": 21,
+            "username": "maxifirtman"
+          }
+        ]
+      },
+      "id": "2113685907165307008",
+      "in_reply_to_user_id": "1794389425549352960",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9648,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113675588758036878",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga @mgonto @maxifirtman Maxi saco hasta libros en O’Really. Wannabe? Por dios, tiene rango y espalda. Muchos de los unicornios seguramente aprendieron de algún lado donde el escribió…."
+    },
+    "2113644666042421384": {
+      "author_id": "1598110731039383552",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T14:52:12.000Z",
+      "edit_history_tweet_ids": [
+        "2113644666042421384"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "138635345",
+            "start": 0,
+            "username": "mgonto"
+          },
+          {
+            "end": 20,
+            "id": "100549257",
+            "start": 8,
+            "username": "maxifirtman"
+          }
+        ]
+      },
+      "id": "2113644666042421384",
+      "in_reply_to_user_id": "138635345",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 78508,
+        "like_count": 49,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113599636992651756",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@mgonto @maxifirtman Gonto, que poco que lo conocen a Maxi, desde los 90 que crea concebido, desde revistas, hasta libros, pasando por proyectos, cursos, charlas, etc. como les jode. No es ningún mala leche, comunica lo que muchos se hacen los boludos."
+    },
+    "2113599636992651756": {
+      "author_id": "138635345",
+      "conversation_id": "2113599636992651756",
+      "created_at": "2026-10-23T11:53:16.000Z",
+      "edit_history_tweet_ids": [
+        "2113599636992651756"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 24,
+            "id": "100549257",
+            "start": 12,
+            "username": "maxifirtman"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/jfroma/status/…",
+            "end": 99,
+            "expanded_url": "https://twitter.com/jfroma/status/2113567347269095645",
+            "start": 76,
+            "url": "https://t.co/xHVqSk8i8Z"
+          }
+        ]
+      },
+      "id": "2113599636992651756",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 5,
+        "impression_count": 23794,
+        "like_count": 69,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113567347269095645",
+          "type": "quoted"
+        }
+      ],
+      "text": "Es por acá! @maxifirtman no lo entiende aun porque trabaja de hacer cursos. https://t.co/xHVqSk8i8Z"
+    },
+    "2113471705507352946": {
+      "author_id": "22950647",
+      "conversation_id": "2113452071013773732",
+      "created_at": "2026-10-23T03:24:55.000Z",
+      "edit_history_tweet_ids": [
+        "2113471705507352946"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1794389425549352960",
+            "start": 0,
+            "username": "PelucaVirga"
+          }
+        ]
+      },
+      "id": "2113471705507352946",
+      "in_reply_to_user_id": "1794389425549352960",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 243,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2113452071013773732",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PelucaVirga Pero si tienen menos reach en redes que yo. No me lo estoy inventando, es la realidad empírica y una verdad objetiva"
+    },
+    "2113376498237469146": {
+      "author_id": "22950647",
+      "conversation_id": "2113376498237469146",
+      "created_at": "2026-10-22T21:06:36.000Z",
+      "edit_history_tweet_ids": [
+        "2113376498237469146"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 247,
+            "id": "1263942652397051904",
+            "start": 238,
+            "username": "belo_app"
+          },
+          {
+            "end": 274,
+            "id": "26553539",
+            "start": 263,
+            "username": "mbeaudroit"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/mgonto/status/…",
+            "end": 300,
+            "expanded_url": "https://twitter.com/mgonto/status/2112917309530788319",
+            "start": 277,
+            "url": "https://t.co/RlLyPNHdBC"
+          }
+        ]
+      },
+      "id": "2113376498237469146",
+      "lang": "es",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 247,
+              "id": "1263942652397051904",
+              "start": 238,
+              "username": "belo_app"
+            },
+            {
+              "end": 274,
+              "id": "26553539",
+              "start": 263,
+              "username": "mbeaudroit"
+            }
+          ]
+        },
+        "text": "En el video básicamente admite que SÍ hubo despidos, que Maxi no mintió cuando contó que circulaba ese rumor, pero que les enoja que no cuente también cuando contratan (como si fuera su obligación!)\n\nLes cuento mi experiencia nefasta con @belo_app (la empresa de @mbeaudroit): \n\n1️⃣ Por un breve tiempo usé la app. La dejé de usar cuando un día mi transferencia a pesos no llegaba, mandé ticket a soporte, no respondían, contacté a alguien del equipo por acá, y me dijeron que había problemas con el proveedor y que los chicos de soporte no daban a basto a responder. \n\nMientras tanto, este Manuel estaba en twitter boludeando en horario laboral. Sí, en vez de ponerse a responder tickets como cualquier founder de startup de este estilo hace si sus clientes tienen el dinero retenido. \n\nUn incompetente. \n\n2️⃣ En 2023 fui a un vivo en YouTube con uno de los founders. Yo en general si la empresa tiene menos reach que yo, y es una empresa con fines de lucro, cobro por eso. Ellos no querían pagar. Como la chica que me contactó me cayó bien y el que me iba a entrevistar en el vivo parecía copado, acepté. \n\nPoco después, leí gente de Belo hablando mal de mí en redes. Me dijeron que hablaban mal de mí en su discord también. Absolutamente IMPRESENTABLES. \n\nRealmente es gente que no tiene dignidad alguna, porque lo PEOR es que en 2025 contratan una agencia de marketing para hacer nuevos vivos y me vuelven a contactar de la agencia esperando QUE VAYA GRATIS DE VUELTA. DESPUÉS DE HABER HABLADO MAL DE MI\n\nRatas, explotadores, y cero profesionales. \n\n3️⃣ Todos los años me llegan cvs de PERFILAZOS, gente que despiden sin causa. Sólo porque al founder o c-level de turno no les caía bien. \n\nNo saben contratar ni despedir. Por eso siempre tienen despidos. Una empresa nunca funcionará correctamente con una cultura así. \n\nEl problema no es despedir, puede haber despidos justificados y los hay en todos lados. \n\nEl problema es LA cantidad de gente que despiden sin justificativo, y sin aprender luego nada sobre cómo tratar con respeto a sus trabajadores. Lo normal NO es estar despidiendo gente competente todo el tiempo y contratando gente nueva  todo el tiempo que luego van a despedir sin causa. \n\nSon una empresa malísima en todo son todo. \n\nMi voto sobre si usar la app o no es seguro es secreto 😶"
+      },
+      "public_metrics": {
+        "bookmark_count": 24,
+        "impression_count": 12632,
+        "like_count": 102,
+        "quote_count": 2,
+        "reply_count": 5,
+        "retweet_count": 6
+      },
+      "referenced_tweets": [
+        {
+          "id": "2112917309530788319",
+          "type": "quoted"
+        }
+      ],
+      "text": "En el video básicamente admite que SÍ hubo despidos, que Maxi no mintió cuando contó que circulaba ese rumor, pero que les enoja que no cuente también cuando contratan (como si fuera su obligación!)\n\nLes cuento mi experiencia nefasta con @belo_app (la empresa de @mbeaudroit): https://t.co/RlLyPNHdBC"
+    },
+    "2113325331763404988": {
+      "author_id": "100549257",
+      "conversation_id": "2113325331763404988",
+      "created_at": "2026-10-22T17:43:17.000Z",
+      "edit_history_tweet_ids": [
+        "2113325331763404988"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 126,
+            "id": "138635345",
+            "start": 119,
+            "username": "mgonto"
+          },
+          {
+            "end": 140,
+            "id": "26553539",
+            "start": 129,
+            "username": "mbeaudroit"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/XKDG4iD0gC",
+            "end": 301,
+            "expanded_url": "https://x.com/maxifirtman/status/2113325331763404988/video/1",
+            "media_key": "13_2113314310562689024",
+            "start": 278,
+            "url": "https://t.co/XKDG4iD0gC"
+          }
+        ]
+      },
+      "id": "2113325331763404988",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 74,
+        "impression_count": 19468,
+        "like_count": 273,
+        "quote_count": 3,
+        "reply_count": 21,
+        "retweet_count": 12
+      },
+      "text": "😂 BLOCK x NABO TV\n\nVenía embalado luego de terminar una clase así que salió video-respuesta al video de los salames de @mgonto y @mbeaudroit donde se inventan una fake news sobre mí tan obvia que da impresión.\n\nCuento en detalle el contexto y cómo funcionan estos mecanismos. 😘 https://t.co/XKDG4iD0gC"
+    },
+    "2111214527186624706": {
+      "author_id": "849441133499486210",
+      "conversation_id": "2111214527186624706",
+      "created_at": "2026-10-16T21:55:42.000Z",
+      "edit_history_tweet_ids": [
+        "2111214527186624706"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/l2uTjrgtMc",
+            "end": 105,
+            "expanded_url": "https://x.com/Miss_Peruu/status/2111214527186624706/video/1",
+            "media_key": "13_2111214371430899712",
+            "start": 82,
+            "url": "https://t.co/l2uTjrgtMc"
+          }
+        ]
+      },
+      "id": "2111214527186624706",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 87,
+        "impression_count": 52492,
+        "like_count": 470,
+        "quote_count": 2,
+        "reply_count": 18,
+        "retweet_count": 46
+      },
+      "text": "Mi participación con Beto Casella en la radio hablando del caso Hernan Casciari 💖 https://t.co/l2uTjrgtMc"
+    },
+    "2109356809496731981": {
+      "author_id": "849441133499486210",
+      "conversation_id": "2109356809496731981",
+      "created_at": "2026-10-11T18:53:47.000Z",
+      "edit_history_tweet_ids": [
+        "2109356809496731981"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/jIg4S6VP94",
+            "end": 256,
+            "expanded_url": "https://x.com/Miss_Peruu/status/2109356809496731981/photo/1",
+            "media_key": "3_2109356802202566656",
+            "start": 233,
+            "url": "https://t.co/jIg4S6VP94"
+          },
+          {
+            "display_url": "pic.x.com/jIg4S6VP94",
+            "end": 256,
+            "expanded_url": "https://x.com/Miss_Peruu/status/2109356809496731981/photo/2",
+            "media_key": "3_2109356802202611712",
+            "start": 233,
+            "url": "https://t.co/jIg4S6VP94"
+          }
+        ]
+      },
+      "id": "2109356809496731981",
+      "lang": "es",
+      "public_metrics": {
+        "bookmark_count": 67,
+        "impression_count": 123577,
+        "like_count": 461,
+        "quote_count": 6,
+        "reply_count": 25,
+        "retweet_count": 21
+      },
+      "text": "Y también hablemos de la similitud a los bots navideños que te duplicaban el dinero en la app de Orsai de Hernan Casciari…\nCasi que es un pedido para que No saques la plata del sistema.\nLlego muy lejos todo, 6 palos verdes juntaron. https://t.co/jIg4S6VP94"
+    },
+    "2101496491835552235": {
+      "author_id": "1518694174505193473",
+      "conversation_id": "2101496491835552235",
+      "created_at": "2026-09-20T02:19:42.000Z",
+      "edit_history_tweet_ids": [
+        "2101496491835552235"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/JsTdGANayU",
+            "end": 46,
+            "expanded_url": "https://x.com/MauroStendel/status/2101496491835552235/photo/1",
+            "media_key": "3_2101496486236168192",
+            "start": 23,
+            "url": "https://t.co/JsTdGANayU"
+          }
+        ]
+      },
+      "id": "2101496491835552235",
+      "lang": "it",
+      "public_metrics": {
+        "bookmark_count": 27,
+        "impression_count": 183763,
+        "like_count": 1869,
+        "quote_count": 25,
+        "reply_count": 398,
+        "retweet_count": 34
+      },
+      "text": "Buongiorno, hai paura? https://t.co/JsTdGANayU"
+    }
+  },
+  "has_more": false
+}

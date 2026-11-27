@@ -1,0 +1,21 @@
+{
+  "data": {
+    "created_at": "2024-05-25T15:26:07.000Z",
+    "description": "Todos a la final.",
+    "id": "1794389425549352960",
+    "location": "Berazategui, Argentina",
+    "name": "Mierdahumana",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2113450279743934464/xoZZhD5Z_normal.jpg",
+    "protected": false,
+    "public_metrics": {
+      "followers_count": 31,
+      "following_count": 3,
+      "like_count": 37,
+      "listed_count": 0,
+      "media_count": 1,
+      "tweet_count": 21
+    },
+    "username": "PelucaVirga",
+    "verified": false
+  }
+}
